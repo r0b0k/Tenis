@@ -900,8 +900,8 @@
                 const seriesData = shownOrder.map(dIdx => {
                     const w = Number(p.wins[dIdx]) || 0;
                     const l = Number(p.losses[dIdx]) || 0;
-                    acc += chartMetric === 'wins' ? w : (w * ptsWin) + (l * ptsLoss);
-                    return acc;
+                    return chartMetric === 'wins' ? w : (w * ptsWin) + (l * ptsLoss);
+                    
                 });
                 return {
                     label: p.name,
