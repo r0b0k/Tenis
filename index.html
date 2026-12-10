@@ -866,11 +866,11 @@
             if (metric === 'wins') {
                 winsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-court-600 shadow-sm transition';
                 pointsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold text-zinc-500 hover:text-zinc-900 transition';
-                subtitle.textContent = 'Evolución acumulada de victorias de cada jugador a lo largo de las jornadas';
+                subtitle.textContent = 'Victorias de cada jugador en cada jornada';
             } else {
                 pointsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-court-600 shadow-sm transition';
                 winsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold text-zinc-500 hover:text-zinc-900 transition';
-                subtitle.textContent = 'Evolución acumulada de puntos de cada jugador a lo largo de las jornadas';
+                subtitle.textContent = 'Puntos de cada jugador en cada jornada';
             }
             renderChart(computeLeagueStats());
         }
