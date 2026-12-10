@@ -947,7 +947,7 @@
             if (!filterSelect || !grid) return;
 
             const currentFilter = filterSelect.value || 'all';
-            const order = sortedRoundIdx();
+            const order = sortedRoundIdx().reverse();;
             filterSelect.innerHTML = `<option value="all">Todas las jornadas (${state.dates.length})</option>` +
                 order.map(idx => `<option value="${idx}">${escapeHtml(state.dates[idx])}</option>`).join('');
             const filterOk = currentFilter === 'all' || state.dates[parseInt(currentFilter, 10)] !== undefined;
