@@ -866,11 +866,11 @@
             if (metric === 'wins') {
                 winsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-court-600 shadow-sm transition';
                 pointsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold text-zinc-500 hover:text-zinc-900 transition';
-                subtitle.textContent = 'Evolución acumulada de victorias de cada jugador a lo largo de las jornadas';
+                subtitle.textContent = 'Victorias de cada jugador en cada jornada';
             } else {
                 pointsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-court-600 shadow-sm transition';
                 winsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold text-zinc-500 hover:text-zinc-900 transition';
-                subtitle.textContent = 'Evolución acumulada de puntos de cada jugador a lo largo de las jornadas';
+                subtitle.textContent = 'Puntos de cada jugador en cada jornada';
             }
             renderChart(computeLeagueStats());
         }
@@ -900,8 +900,8 @@
                 const seriesData = shownOrder.map(dIdx => {
                     const w = Number(p.wins[dIdx]) || 0;
                     const l = Number(p.losses[dIdx]) || 0;
-                    acc += chartMetric === 'wins' ? w : (w * ptsWin) + (l * ptsLoss);
-                    return acc;
+                    return chartMetric === 'wins' ? w : (w * ptsWin) + (l * ptsLoss);
+                    
                 });
                 return {
                     label: p.name,
@@ -947,7 +947,7 @@
             if (!filterSelect || !grid) return;
 
             const currentFilter = filterSelect.value || 'all';
-            const order = sortedRoundIdx();
+            const order = sortedRoundIdx().reverse();;
             filterSelect.innerHTML = `<option value="all">Todas las jornadas (${state.dates.length})</option>` +
                 order.map(idx => `<option value="${idx}">${escapeHtml(state.dates[idx])}</option>`).join('');
             const filterOk = currentFilter === 'all' || state.dates[parseInt(currentFilter, 10)] !== undefined;
