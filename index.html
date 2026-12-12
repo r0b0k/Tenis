@@ -1,1382 +1,611 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f6f3fb">
-    <meta name="color-scheme" content="dark">
-    <title>Liga de Tenis Rotativa 2026 · Ranking, resultados y registro de partidos</title>
-    <meta name="description" content="Ranking en vivo de la Liga de Tenis Rotativa 2026: tabla de posiciones, resultados por jornada y registro de partidos. Instálala como app en tu celular.">
-    <meta name="keywords" content="liga de tenis, ranking de tenis, tabla de posiciones, resultados por jornada, registro de partidos, torneo de tenis, liga rotativa, tenis fines de semana, 2026">
-    <meta name="author" content="r0b0k">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://r0b0k.github.io/Tenis/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#EDEFF7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D1A" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<title>Liga de Tenis Rotativa 2026 · Ranking, resultados y registro de partidos</title>
+<meta name="description" content="Ranking en vivo de la Liga de Tenis Rotativa 2026: tabla de posiciones, resultados por jornada y registro de partidos. Instálala como app en tu celular.">
+<meta name="keywords" content="liga de tenis, ranking de tenis, tabla de posiciones, resultados por jornada, registro de partidos, torneo de tenis, liga rotativa, tenis fines de semana, 2026">
+<meta name="author" content="r0b0k">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://r0b0k.github.io/Tenis/">
 
-    <!-- Google Analytics 4 (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ANM2422PS7"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){ dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-WW6TF37JC0');
-    </script>
-    <!-- End Google Analytics 4 -->
+<!-- Google Analytics 4 (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ANM2422PS7"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-WW6TF37JC0');
+</script>
+<!-- Google Tag Manager (NO agregues otra etiqueta GA4 dentro de GTM para no duplicar datos) -->
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P7MKB5KJ');
+window.track=function(name,params){
+  params=params||{};
+  try{ if(name==='virtual_page_view') gtag('event','page_view',params); else gtag('event',name,params); }catch(e){}
+  try{ window.dataLayer.push(Object.assign({event:'app_'+name},params)); }catch(e){}
+};
+</script>
 
-    <!-- Google Tag Manager (cargado; NO agregues otra etiqueta GA4 dentro de GTM para no duplicar datos) -->
-    <script>
-        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-        var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-        j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-        })(window,document,'script','dataLayer','GTM-P7MKB5KJ');
+<!-- Compartir -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Liga de Tenis Rotativa">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="🎾 Liga de Tenis Rotativa 2026">
+<meta property="og:description" content="Mira el ranking en vivo, los resultados por jornada y la gráfica de rendimiento de la liga.">
+<meta property="og:url" content="https://r0b0k.github.io/Tenis/">
+<meta property="og:image" content="https://r0b0k.github.io/Tenis/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Liga de Tenis Rotativa 2026: pelota de tenis sobre fondo oscuro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🎾 Liga de Tenis Rotativa 2026">
+<meta name="twitter:description" content="Mira el ranking en vivo, los resultados por jornada y la gráfica de rendimiento de la liga.">
+<meta name="twitter:image" content="https://r0b0k.github.io/Tenis/og-image.png">
+<meta name="twitter:image:alt" content="Liga de Tenis Rotativa 2026">
 
-        // Ayudante de eventos: envía a GA4 (gtag) y deja el evento disponible en GTM (dataLayer)
-        window.track = function (name, params) {
-            params = params || {};
-            try {
-                if (name === 'virtual_page_view') gtag('event', 'page_view', params);   // cambio de pestaña
-                else gtag('event', name, params);
-            } catch (e) { /* sin analítica */ }
-            try { window.dataLayer.push(Object.assign({ event: 'app_' + name }, params)); } catch (e) { /* sin analítica */ }
-        };
-    </script>
-    <!-- End Google Tag Manager -->
+<!-- PWA -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="application-name" content="Liga Tenis">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Liga Tenis">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎾%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Liga de Tenis Rotativa 2026","alternateName":"Liga Tenis","url":"https://r0b0k.github.io/Tenis/","description":"Ranking en vivo de la Liga de Tenis Rotativa 2026: tabla de posiciones, resultados por jornada y registro de partidos. Instálala como app en tu celular.","applicationCategory":"SportsApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"es","image":"https://r0b0k.github.io/Tenis/og-image.png","author":{"@type":"Person","name":"r0b0k"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 
-    <!-- Compartir: Open Graph (WhatsApp, Facebook, LinkedIn, Telegram) -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Liga de Tenis Rotativa">
-    <meta property="og:locale" content="es_CL">
-    <meta property="og:title" content="🎾 Liga de Tenis Rotativa 2026">
-    <meta property="og:description" content="Mira el ranking en vivo, los resultados por jornada y la gráfica de rendimiento de la liga.">
-    <meta property="og:url" content="https://r0b0k.github.io/Tenis/">
-    <meta property="og:image" content="https://r0b0k.github.io/Tenis/og-image.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Liga de Tenis Rotativa 2026: pelota de tenis sobre fondo oscuro">
-
-    <!-- Compartir: Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="🎾 Liga de Tenis Rotativa 2026">
-    <meta name="twitter:description" content="Mira el ranking en vivo, los resultados por jornada y la gráfica de rendimiento de la liga.">
-    <meta name="twitter:image" content="https://r0b0k.github.io/Tenis/og-image.png">
-    <meta name="twitter:image:alt" content="Liga de Tenis Rotativa 2026">
-
-    <!-- App instalable (PWA) -->
-    <link rel="manifest" href="manifest.webmanifest">
-    <meta name="application-name" content="Liga Tenis">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Liga Tenis">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <meta name="format-detection" content="telephone=no">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎾%3C/text%3E%3C/svg%3E">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-
-    <!-- Datos estructurados (SEO) -->
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Liga de Tenis Rotativa 2026", "alternateName": "Liga Tenis", "url": "https://r0b0k.github.io/Tenis/", "description": "Ranking en vivo de la Liga de Tenis Rotativa 2026: tabla de posiciones, resultados por jornada y registro de partidos. Instálala como app en tu celular.", "applicationCategory": "SportsApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "es", "image": "https://r0b0k.github.io/Tenis/og-image.png", "author": {"@type": "Person", "name": "r0b0k"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-    <!-- Chart.js para gráficos de rendimiento -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.js"></script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    colors: {
-                        court: { 50:'#f2f9e6', 100:'#e5f3cc', 200:'#d2e8ac', 500:'#a9d27a', 600:'#c8eaa3', 700:'#b4de88', 800:'#4f7f2e', 900:'#365a1f' },
-                        navy: { 800:'#4a4863', 900:'#34324a', 950:'#262538' },
-                        tennis: { ball:'#e5f3cc', neon:'#c8eaa3' }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            background-color: #f1f5f9;
-            color: #0f172a;
-        }
-        input[type=number]::-webkit-inner-spin-button, 
-        input[type=number]::-webkit-outer-spin-button { 
-            opacity: 1;
-        }
-        .table-scroll::-webkit-scrollbar {
-            height: 8px;
-        }
-        .table-scroll::-webkit-scrollbar-track {
-            background: #f1f5f9;
-            border-radius: 8px;
-        }
-        .table-scroll::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 8px;
-        }
-        .table-scroll::-webkit-scrollbar-thumb:hover {
-            background: #94a3b8;
-        }
-
-        /* ===== Tema pastel claro ===== */
-        html { color-scheme: light; }
-        body { background: linear-gradient(180deg, #f6f3fb 0%, #fbf6f4 100%) fixed; color: #34324a; -webkit-font-smoothing: antialiased; }
-        h1, h2, h3, .font-display { font-family: 'Space Grotesk', 'Inter', sans-serif; }
-        ::placeholder { color: #9a98b0; }
-        .table-scroll::-webkit-scrollbar-track { background: #f0ebf8; }
-        .table-scroll::-webkit-scrollbar-thumb { background: #d4cbe8; }
-        dialog { background: #ffffff; color: #34324a; border: 1px solid #e9e3f4; }
-        dialog::backdrop { background: rgba(70,60,100,.25); backdrop-filter: blur(3px); }
-        dialog input { background: #faf8fe; color: #34324a; }
-        select:disabled, input:disabled { opacity: .5; cursor: not-allowed; }
-        .card-hover { transition: box-shadow .2s ease; }
-        .card-hover:hover { box-shadow: 0 10px 28px -14px rgba(120,100,170,.35); }
-        /* superficies */
-        body .rounded-2xl { border-radius: 20px; }
-        body .bg-white { background-color: #ffffff; }
-        body .shadow-sm { box-shadow: 0 2px 14px -6px rgba(120,100,170,.22); }
-        body .bg-slate-50 { background-color: #f9f6fd; }
-        body .bg-slate-100, body .bg-zinc-100, body .bg-white\/80 { background-color: #f1ecf9; }
-        body .bg-slate-200 { background-color: #e9e2f4; }
-        body .border-zinc-200, body .border-slate-200 { border-color: #ebe5f5; }
-        body .border-slate-300 { border-color: #d9d0ea; }
-        body .border-slate-100, body .divide-slate-100 > :not([hidden]) ~ :not([hidden]) { border-color: #f1ecf9; }
-        body .hover\:bg-slate-50:hover, body .hover\:bg-zinc-50:hover, body .hover\:bg-zinc-100:hover { background-color: #f6f1fc; }
-        body .hover\:bg-slate-200:hover { background-color: #e2d9f1; }
-        /* texto */
-        body .text-navy-900, body .text-zinc-900 { color: #34324a; }
-        body .hover\:text-zinc-900:hover { color: #34324a; }
-        body .text-zinc-700, body .text-slate-700 { color: #4a4863; }
-        body .text-zinc-600, body .text-slate-600 { color: #5f5d79; }
-        body .text-zinc-500, body .text-slate-500 { color: #6b6985; }
-        body .text-slate-400 { color: #9a98b0; }
-        /* acento verde pastel */
-        body .bg-court-600, body .bg-court-700 { background-color: #c8eaa3; color: #2f5233; }
-        body .hover\:bg-court-800:hover { background-color: #b4de88; }
-        body .text-court-600, body .text-court-700 { color: #4f7f2e; }
-        body .bg-lime-200 { background-color: #e5f3cc; }
-        body .text-lime-800 { color: #4f7f2e; }
-        body .tab-btn.bg-court-600 { box-shadow: 0 2px 10px -4px rgba(120,170,80,.55); }
-        /* semánticos pastel */
-        body .text-emerald-600, body .text-emerald-700, body .text-emerald-800 { color: #2f8a5f; }
-        body .text-rose-600, body .text-rose-700, body .text-rose-800 { color: #c2415c; }
-        body .text-amber-700 { color: #a4650d; }
-        body .text-sky-700 { color: #2f7ba8; }
-        body .text-orange-700 { color: #c2611f; }
-        body .bg-emerald-50, body .bg-emerald-50\/70 { background-color: #e9f8f0; }
-        body .bg-emerald-100 { background-color: #d5f1e3; }
-        body .bg-rose-50, body .bg-rose-50\/70 { background-color: #fdeef2; }
-        body .hover\:bg-rose-100:hover { background-color: #fadce5; }
-        body .bg-amber-50 { background-color: #fff6df; }
-        body .bg-amber-100 { background-color: #ffecbd; }
-        body .bg-sky-50 { background-color: #e8f5fd; }
-        body .border-emerald-200, body .border-emerald-300 { border-color: #bfe8d2; }
-        body .border-rose-200, body .border-rose-300 { border-color: #f6c9d6; }
-        body .ring-emerald-200 { --tw-ring-color: #bfe8d2; }
-        body .ring-rose-200 { --tw-ring-color: #f6c9d6; }
-        body .ring-amber-200 { --tw-ring-color: #f7dc9a; }
-        body .ring-sky-200 { --tw-ring-color: #bfe2f5; }
-        /* botón deshabilitado */
-        body .disabled\:bg-slate-300:disabled, body .disabled\:hover\:bg-slate-300:disabled:hover { background-color: #e4def0; }
-        body .disabled\:text-slate-500:disabled { color: #8d8ba6; }
-
-        /* ===== Cajas por categoría (acento de color) ===== */
-        body .tone-violet { background: linear-gradient(180deg,#f4effd 0,#ffffff 110px); border-top: 4px solid #c3b1ec; }
-        body .tone-sky    { background: linear-gradient(180deg,#eaf6fd 0,#ffffff 110px); border-top: 4px solid #a6d4f0; }
-        body .tone-peach  { background: linear-gradient(180deg,#fff2e8 0,#ffffff 110px); border-top: 4px solid #f5bd94; }
-        body .tone-mint   { background: linear-gradient(180deg,#e8f8f1 0,#ffffff 110px); border-top: 4px solid #98d9bf; }
-        body .tone-amber  { background: linear-gradient(180deg,#fff6df 0,#ffffff 110px); border-top: 4px solid #f1d076; }
-        body .tone-lime   { background: linear-gradient(180deg,#f2f9e4 0,#ffffff 110px); border-top: 4px solid #bddf8c; }
-        body .tone-slate  { background: linear-gradient(180deg,#f1eff7 0,#ffffff 110px); border-top: 4px solid #d3cde3; }
-    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+ --bg:#EDEFF7;--surface:#fff;--ink:#14172B;--mute:#6A6F8A;--chip:rgba(20,23,43,.06);--line:rgba(20,23,43,.08);
+ --brand:#3547F5;--ball:#E4F95A;--win:#0E9F77;--loss:#E5486B;--win-bg:rgba(14,159,119,.12);--loss-bg:rgba(229,72,107,.12);
+ --warn:#B7791F;--warn-bg:rgba(240,176,48,.18);
+ --display:'Bricolage Grotesque','Avenir Next','Segoe UI',system-ui,sans-serif;--body:'DM Sans','Avenir Next','Segoe UI',system-ui,sans-serif;
+ --shadow:0 1px 0 rgba(255,255,255,.7) inset,0 18px 36px -24px rgba(40,50,120,.35)}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0D1A;--surface:#151830;--ink:#EEF0FF;--mute:#8E93B5;--chip:rgba(255,255,255,.07);--line:rgba(255,255,255,.08);
+ --brand:#6B7BFF;--win:#35D3A3;--loss:#FF7A96;--win-bg:rgba(53,211,163,.14);--loss-bg:rgba(255,122,150,.14);--warn:#F4C95D;--warn-bg:rgba(244,201,93,.14);
+ --shadow:0 1px 0 rgba(255,255,255,.05) inset,0 18px 36px -24px rgba(0,0,0,.7)}}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:15px;line-height:1.4;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100dvh}
+button,input,select{font-family:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+[hidden],.hide{display:none!important}
+.app{width:min(100%,560px);margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 18px) 20px calc(env(safe-area-inset-bottom,0px) + 128px)}
+.head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:6px}
+.head h1{font-family:var(--display);font-weight:800;font-size:34px;line-height:1;letter-spacing:-.035em}
+.head p{color:var(--mute);margin-top:6px;font-size:14px}
+.acts{display:flex;gap:8px;flex:none}
+.ibtn{width:44px;height:44px;border-radius:50%;border:0;background:var(--surface);box-shadow:var(--shadow);display:grid;place-items:center;transition:transform .15s}
+.ibtn:active{transform:scale(.92)}
+.ibtn.on{background:var(--ball);color:#1d2200}
+.ibtn.install{background:var(--brand);color:#fff}
+.sync{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:700;background:var(--chip);color:var(--mute);margin:10px 0 18px}
+.sync i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.sync.online{background:var(--win-bg);color:var(--win)}.sync.online i{animation:pulse 2s infinite}
+.sync.saving{background:rgba(53,71,245,.12);color:var(--brand)}
+.sync.error{background:var(--loss-bg);color:var(--loss)}
+@keyframes pulse{50%{opacity:.35}}
+.stack{display:grid;gap:16px}
+.card{background:var(--surface);border-radius:28px;padding:18px;box-shadow:var(--shadow)}
+.card h2{font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.02em}
+.sub{color:var(--mute);font-size:13px;margin-top:2px}
+.hero{position:relative;overflow:hidden;border-radius:34px;padding:22px;color:#fff;min-height:236px;background:linear-gradient(155deg,#4A5CFF 0%,#2736DB 58%,#1B25A8 100%);box-shadow:0 28px 40px -26px rgba(39,54,219,.9),0 1px 0 rgba(255,255,255,.35) inset}
+.hero svg.court{position:absolute;right:-30px;bottom:-26px;width:250px}
+.hero>*:not(svg){position:relative}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:700;font-size:13px}
+.badge i{width:14px;height:14px;border-radius:50%;background:var(--ball);box-shadow:0 0 0 3px rgba(228,249,90,.28)}
+.hero .name{font-family:var(--display);font-weight:700;font-size:26px;letter-spacing:-.02em;margin-top:16px}
+.hero .big{font-family:var(--display);font-weight:800;font-size:92px;line-height:.9;letter-spacing:-.05em;margin-top:4px}
+.hero .big small{font-size:20px;font-weight:700;letter-spacing:0;color:var(--ball);margin-left:6px}
+.mini{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.mini span{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.15);font-size:13px;font-weight:700}
+details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
+details+details{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:30px 44px 1fr auto;gap:12px;align-items:center;padding:12px 4px}
+.pos{width:30px;height:30px;border-radius:10px;background:var(--chip);display:grid;place-items:center;font-weight:800;font-size:14px}
+.pos.first{background:var(--ball);color:#1d2200}
+.av{width:44px;height:44px;border-radius:16px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:800;font-size:19px;flex:none}
+.who b{display:block;font-size:16px}.who small{color:var(--mute);font-size:12.5px}
+.bar{display:block;height:5px;border-radius:9px;background:var(--chip);margin-top:7px;overflow:hidden}.bar u{display:block;height:100%;border-radius:9px}
+.pts{text-align:right}.pts b{font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1}.pts small{display:block;color:var(--mute);font-size:12px}
+.det{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 0 14px}
+.det div{background:var(--chip);border-radius:16px;padding:10px}.det .w2{grid-column:span 2}
+.det small{display:block;color:var(--mute);font-size:11.5px}.det b{font-family:var(--display);font-size:15px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.seg{display:flex;background:var(--chip);border-radius:999px;padding:4px}
+.seg button{border:0;background:transparent;padding:7px 14px;border-radius:999px;font-weight:700;font-size:13px;color:var(--mute);transition:background .2s,color .2s}
+.seg button.on{background:var(--surface);color:var(--ink);box-shadow:0 2px 8px -2px rgba(20,23,60,.25)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0 4px;font-size:12.5px;color:var(--mute)}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+svg.chart{width:100%;height:auto;display:block;overflow:visible}svg.chart text{font-family:var(--body);font-size:9.5px;fill:var(--mute)}
+.match{display:flex;align-items:center;gap:12px;padding:11px 0}.match+.match{border-top:1px solid var(--line)}
+.match .av{width:36px;height:36px;border-radius:13px;font-size:15px}.match>div{flex:1;min-width:0}.match small{display:block;color:var(--mute);font-size:12.5px}
+.tag{padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:var(--chip);color:var(--mute);white-space:nowrap}
+.tag.ok{background:var(--win-bg);color:var(--win)}.tag.dif{background:var(--warn-bg);color:var(--warn)}.tag.no{background:var(--loss-bg);color:var(--loss)}
+.mini-btn{border:0;border-radius:999px;padding:7px 13px;font-size:12px;font-weight:700;background:var(--chip);flex:none}
+.mini-btn.del{background:var(--loss-bg);color:var(--loss)}
+.step{display:inline-flex;align-items:center;gap:2px;background:var(--chip);border-radius:999px;padding:3px}
+.step button{width:32px;height:32px;border-radius:50%;border:0;background:var(--surface);font-size:18px;font-weight:700;line-height:1;box-shadow:0 2px 6px -2px rgba(20,23,60,.3);transition:transform .15s}
+.step button:active{transform:scale(.88)}
+.step b{min-width:30px;text-align:center;font-family:var(--display);font-size:17px}.step.w b{color:var(--win)}.step.l b{color:var(--loss)}
+.rule{display:flex;justify-content:space-between;align-items:center;padding:8px 0}.rule+.rule{border-top:1px solid var(--line)}
+.note{margin-top:10px;padding:12px 14px;border-radius:18px;background:var(--chip);font-size:12.5px;color:var(--mute)}.note b{color:var(--ink)}
+.form{display:flex;gap:8px;margin-top:12px}
+.field{flex:1;min-width:0;height:48px;border-radius:999px;border:0;background:var(--chip);padding:0 18px;font-size:15px}
+.field::placeholder{color:var(--mute)}
+.btn{width:100%;height:58px;border:0;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;font-size:16px;box-shadow:0 16px 26px -14px rgba(53,71,245,.85),0 1px 0 rgba(255,255,255,.3) inset;transition:transform .15s,background .2s}
+.btn:active{transform:scale(.98)}.btn:disabled{background:var(--chip);color:var(--mute);box-shadow:none;cursor:not-allowed}
+.btn.sm{width:auto;height:48px;padding:0 20px;font-size:14px;flex:none}
+.today{display:flex;align-items:center;gap:14px}.today .dot{width:48px;height:48px;border-radius:18px;background:var(--ball);display:grid;place-items:center;flex:none}
+.today b{font-family:var(--display);font-size:22px;letter-spacing:-.02em;display:block;line-height:1.1}.today small{color:var(--mute)}.today .tag{margin-left:auto}
+.label{font-weight:700;font-size:14px;margin:2px 4px 10px;display:flex;align-items:center;gap:8px}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:10px}
+.pchip{border:2px solid transparent;background:var(--chip);border-radius:24px;padding:14px 6px 12px;display:grid;justify-items:center;gap:8px;font-weight:700;font-size:14px;transition:background .2s,border-color .2s,transform .15s}
+.pchip:active{transform:scale(.96)}.pchip.win{background:var(--win-bg);border-color:var(--win)}.pchip.loss{background:var(--loss-bg);border-color:var(--loss)}
+.summary{min-height:40px;text-align:center;color:var(--mute);font-size:14px;padding:4px 8px}.summary b{color:var(--ink)}
+.rhead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.rhead b{font-family:var(--display);font-size:19px;letter-spacing:-.02em}
+.rhead span{display:flex;align-items:center;gap:8px}
+.cols,.rplayer{display:grid;grid-template-columns:1fr 112px 112px;gap:8px;align-items:center}
+.cols{color:var(--mute);font-size:12px;font-weight:700;text-align:center;padding:4px 0}.cols span:first-child{text-align:left}
+.rplayer{padding:9px 0}.rplayer+.rplayer{border-top:1px solid var(--line)}
+.rplayer .nm{display:flex;align-items:center;gap:10px;font-weight:700;min-width:0}.rplayer .nm small{display:block;color:var(--mute);font-weight:500;font-size:11.5px}
+.rplayer .av{width:30px;height:30px;border-radius:11px;font-size:13px}
+.addround{display:grid;gap:12px}.addround .form{margin:0}
+.filter{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+select.field{appearance:none;-webkit-appearance:none;font-weight:700}
+.foot{margin-top:28px;text-align:center;color:var(--mute);font-size:12px;display:grid;gap:4px}
+/* Menú inferior destacado */
+.tabbar{position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 14px);width:min(calc(100% - 28px),500px);display:flex;gap:6px;padding:7px;border-radius:999px;
+ background:linear-gradient(160deg,#4A5CFF 0%,#2736DB 58%,#1B25A8 100%);box-shadow:0 26px 44px -14px rgba(39,54,219,.8),0 0 0 1px rgba(255,255,255,.2) inset,0 -10px 30px -12px rgba(39,54,219,.45)}
+.tab{flex:1;height:60px;border:0;border-radius:999px;background:transparent;color:rgba(255,255,255,.78);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:700;font-size:12px;transition:background .25s,color .25s,transform .15s}
+.tab:active{transform:scale(.95)}
+.tab.on{background:var(--ball);color:#1d2200;box-shadow:0 8px 20px -6px rgba(228,249,90,.7)}
+.tab:focus-visible{outline-color:#fff}
+dialog{border:0;border-radius:28px;padding:0;width:min(92vw,380px);background:var(--surface);color:var(--ink);box-shadow:0 30px 60px -20px rgba(10,15,60,.6);margin:auto}
+dialog::backdrop{background:rgba(15,18,50,.45);backdrop-filter:blur(6px)}
+dialog .in{padding:24px;display:grid;gap:12px}dialog h3{font-family:var(--display);font-size:22px;letter-spacing:-.02em}
+dialog .field{height:52px;width:100%}.err{color:var(--loss);font-size:12.5px;font-weight:700}
+.acts2{display:flex;gap:8px;justify-content:flex-end}.acts2 .btn{height:50px}
+.btn.ghost{background:var(--chip);color:var(--ink);box-shadow:none;width:auto;padding:0 20px;font-size:14px}
+.btn.ok{width:auto;padding:0 24px;font-size:14px}
+#toast{position:fixed;z-index:60;left:50%;top:calc(env(safe-area-inset-top,0px) + 12px);transform:translate(-50%,-40px);opacity:0;max-width:92vw;padding:12px 18px;border-radius:22px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;text-align:center;transition:transform .35s cubic-bezier(.2,1.2,.4,1),opacity .25s;pointer-events:none}
+#toast.show{transform:translate(-50%,0);opacity:1}#toast.warning{background:#FFD36B;color:#4a3100}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-court-600 selection:text-white">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7MKB5KJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    <noscript>
-        <div style="padding:24px;font-family:sans-serif;background:#f6f3fb;color:#34324a;text-align:center">
-            <h1>🎾 Liga de Tenis Rotativa 2026</h1>
-            <p>Ranking en vivo, resultados por jornada y registro de partidos. Activa JavaScript para ver los datos de la liga.</p>
-        </div>
-    </noscript>
-
-    <!-- Notificación Toast Flotante -->
-    <div id="toast-container" class="fixed left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 pointer-events-none w-[92vw] max-w-sm text-center" style="top: calc(env(safe-area-inset-top, 0px) + 12px);"></div>
-    <!-- Ventana de inicio de sesión -->
-    <dialog id="login-dialog" class="rounded-2xl p-0 shadow-2xl backdrop:bg-black/50 w-[90vw] max-w-sm">
-        <form onsubmit="handleLogin(event)" class="p-6 space-y-4">
-            <h3 class="text-base font-bold text-navy-900">Iniciar sesión para editar</h3>
-            <input id="login-email" type="email" required autocomplete="username" placeholder="Correo" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm">
-            <input id="login-pass" type="password" required autocomplete="current-password" placeholder="Contraseña" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm">
-            <p id="login-error" class="hidden text-xs text-rose-600 font-semibold"></p>
-            <div class="flex justify-end gap-2">
-                <button type="button" onclick="document.getElementById('login-dialog').close()" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-600 bg-slate-100">Cancelar</button>
-                <button type="submit" class="px-4 py-2 rounded-xl text-xs font-bold text-white bg-court-700">Entrar</button>
-            </div>
-        </form>
-    </dialog>
-
-    <!-- Encabezado Deportivo -->
-    <header class="sticky top-0 z-40 border-b border-zinc-200" style="background:rgba(251,248,255,.88);backdrop-filter:blur(8px)">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
-            <div class="flex items-center gap-3 min-w-0">
-                <svg width="34" height="34" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="#d3efb0"></circle><path d="M4.5 6.5c5 3 5 10 0 13M21.5 6.5c-5 3-5 10 0 13" fill="none" stroke="#6d9a48" stroke-width="1.6" stroke-linecap="round"></path></svg>
-                <div class="min-w-0">
-                    <h1 class="font-display text-lg sm:text-xl font-bold text-navy-900 truncate leading-tight">Liga de Tenis Rotativa</h1>
-                    <p class="text-xs text-slate-500 truncate">Temporada 2026 · Fines de semana</p>
-                </div>
-            </div>
-            <nav class="order-last w-full md:order-none md:w-auto flex gap-1 bg-white border border-zinc-200 rounded-full p-1 overflow-x-auto">
-                <button id="tab-btn-ranking" onclick="switchTab('ranking')" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition whitespace-nowrap bg-court-600"><span class="text-xs" aria-hidden="true">🏆</span><span>Ranking</span></button>
-                <button id="tab-btn-quick" onclick="switchTab('quick')" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition whitespace-nowrap text-slate-500 hover:text-zinc-900"><span class="text-xs" aria-hidden="true">⚡</span><span>Registro</span></button>
-                <button id="tab-btn-rounds" onclick="switchTab('rounds')" class="tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition whitespace-nowrap text-slate-500 hover:text-zinc-900"><span class="text-xs" aria-hidden="true">📅</span><span>Jornadas</span></button>
-            </nav>
-            <div class="flex items-center gap-2 shrink-0">
-                <span id="auth-user" class="hidden text-xs text-slate-500 truncate max-w-[120px] sm:max-w-[200px]"></span>
-                <button id="login-btn" type="button" onclick="openLogin()" class="px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-zinc-900 text-xs font-semibold flex items-center gap-1.5 transition">
-                    <span aria-hidden="true">🔒</span> Iniciar sesión
-                </button>
-                <button id="logout-btn" type="button" onclick="doLogout()" class="hidden px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-zinc-900 text-xs font-semibold flex items-center gap-1.5 transition">
-                    <span aria-hidden="true">🚪</span> Salir
-                </button>
-                <button id="share-btn" type="button" onclick="shareApp()" aria-label="Compartir" title="Compartir" class="px-3 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-sm transition">📤</button>
-                <button id="install-btn" type="button" onclick="installApp()" class="hidden px-3 py-2.5 rounded-xl bg-court-600 text-xs font-bold transition">📲 Instalar</button>
-            </div>
-        </div>
-    </header>
-
-    <!-- Contenedor Principal -->
-    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
-
-        <!-- ========================================================= -->
-        <!-- PESTAÑA 1: RANKING GENERAL (TIEMPO REAL)                  -->
-        <!-- ========================================================= -->
-        <section id="view-ranking" class="space-y-6">
-            <!-- Tabla Principal de Ranking -->
-            <div class="tone-violet bg-white rounded-2xl shadow-sm border border-zinc-200 overflow-hidden">
-                <div class="px-6 py-4 border-b border-zinc-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                    <div>
-                        <h2 class="text-lg font-bold text-zinc-900 flex items-center gap-2">
-                            <span class="text-court-600" aria-hidden="true">🏅</span>
-                            Tabla General de Posiciones
-                        </h2>
-                        <p class="text-xs text-zinc-500">Ordenada automáticamente por Índice de Desempate en tiempo real</p>
-                    </div>
-                    <span id="sync-status-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 ring-1 ring-amber-200">
-                        <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-                        Conectando a nube...
-                    </span>
-                </div>
-
-                <div class="overflow-x-auto table-scroll">
-                    <table class="w-full text-left border-collapse">
-                        <thead>
-                            <tr class="bg-slate-50 border-b border-zinc-200 text-[11px] font-bold uppercase tracking-wider text-slate-500">
-                                <th class="py-3.5 px-4 text-center w-16">Pos.</th>
-                                <th class="py-3.5 px-4">Jugador</th>
-                                <th class="py-3.5 px-4 text-center bg-court-50/70 text-court-900">Puntos Totales</th>
-                                <th class="py-3.5 px-4 text-center">PJ</th>
-                                <th class="py-3.5 px-4 text-center text-emerald-700">Victorias</th>
-                                <th class="py-3.5 px-4 text-center text-rose-700">Derrotas</th>
-                                <th class="py-3.5 px-4 text-center">% Victorias</th>
-                                <th class="py-3.5 px-4 text-center">% Efectividad Pts</th>
-                                <th class="py-3.5 px-4 text-center bg-sky-50 text-sky-700 whitespace-nowrap">Mejor día</th>
-                                <th class="py-3.5 px-4 text-right">Índice Desempate</th>
-                            </tr>
-                        </thead>
-                        <tbody id="ranking-tbody" class="divide-y divide-slate-100 text-sm">
-                            <!-- Renderizado dinámico por JS -->
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <!-- Podio -->
-            <!--div id="podium" class="grid grid-cols-1 md:grid-cols-[1.3fr_1fr_1fr] gap-4"></div-->
-
-            <div class="grid grid-cols-1 gap-6">
-                <!-- Gráfico de Rendimiento por Jornada (2 columnas) -->
-                <div class="tone-sky bg-white rounded-2xl shadow-sm border border-zinc-200 p-6 flex flex-col justify-between">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                        <div>
-                            <h3 class="text-base font-bold text-zinc-900 flex items-center gap-2"><span class="text-court-600" aria-hidden="true">📈</span> Rendimiento por Jornada</h3>
-                            <p id="chart-subtitle" class="text-xs text-zinc-500">Evolución acumulada de victorias de cada jugador a lo largo de las jornadas</p>
-                            <div id="chart-leader" class="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-zinc-100 text-zinc-700 text-xs font-semibold"></div>
-                        </div>
-                        <div class="inline-flex rounded-xl bg-zinc-100 p-1 self-start sm:self-auto">
-                            <button type="button" id="chart-mode-wins" onclick="setChartMetric('wins')" class="px-3 py-1 rounded-lg text-xs font-bold bg-court-600 shadow-sm transition"><span class="mr-1" aria-hidden="true">🏆</span>Victorias</button>
-                            <button type="button" id="chart-mode-points" onclick="setChartMetric('points')" class="px-3 py-1 rounded-lg text-xs font-bold text-zinc-500 hover:text-zinc-900 transition"><span class="mr-1" aria-hidden="true">⭐</span>Puntos</button>
-                        </div>
-                    </div>
-                    <div class="relative h-72 w-full">
-                        <canvas id="rankingChart"></canvas>
-                    </div>
-                </div>
-                <!-- Últimos partidos -->
-                <div class="tone-peach bg-white rounded-2xl shadow-sm border border-zinc-200 p-6 flex flex-col gap-4">
-                    <h3 class="text-base font-bold text-navy-900 flex items-center gap-2"><span class="text-court-600" aria-hidden="true">🕘</span> Últimos partidos</h3>
-                    <div id="recent-matches" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-sm"></div>
-                </div>
-            </div>
-
-            <!-- Panel de jugadores (solo editores) -->
-            <div data-admin-only class="hidden tone-mint bg-white rounded-2xl shadow-sm border border-zinc-200 p-6 space-y-4">
-                <div class="flex items-center gap-2 text-navy-900">
-                    <span class="text-court-600" aria-hidden="true">👥</span>
-                    <h3 class="text-base font-bold">Jugadores</h3>
-                </div>
-                <ul id="players-list" class="divide-y divide-slate-100 text-sm"></ul>
-                <form onsubmit="addPlayer(event)" class="flex gap-2">
-                    <input id="new-player-name" type="text" maxlength="30" required placeholder="Nombre del nuevo jugador" class="flex-1 rounded-xl border border-slate-300 px-3 py-2 text-sm">
-                    <button type="submit" class="px-4 py-2 rounded-xl bg-court-700 hover:bg-court-800 text-white text-xs font-bold">Agregar</button>
-                </form>
-            </div>
-            <!-- Panel de Reglas y Sistema de Puntuación Configurable (1 columna) -->
-                <div class="tone-amber bg-white rounded-2xl shadow-sm border border-zinc-200 p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <div class="flex items-center gap-2 text-navy-900 mb-1">
-                            <span class="text-court-600" aria-hidden="true">⚙️</span>
-                            <h3 class="text-base font-bold">Sistema de Puntuación</h3>
-                        </div>
-                        <p class="text-xs text-slate-500 mb-4">Valores configurables.</p>
-
-                        <div class="space-y-3 bg-slate-50 p-4 rounded-xl border border-zinc-200/80">
-                            <div class="flex items-center justify-between">
-                                <label for="pts-win-input" class="text-xs font-bold text-slate-700">Puntos por Victoria:</label>
-                                <div class="flex items-center gap-2">
-                                    <input id="pts-win-input" type="number" min="0" max="10" step="1" onchange="updateScoringRules()" class="w-16 text-center font-extrabold text-court-800 bg-white border border-slate-300 rounded-lg py-1 text-sm focus:ring-2 focus:ring-court-500 focus:outline-none">
-                                    <span class="text-xs text-slate-500 font-medium">pts</span>
-                                </div>
-                            </div>
-                            <div class="flex items-center justify-between">
-                                <label for="pts-loss-input" class="text-xs font-bold text-slate-700">Puntos por Derrota:</label>
-                                <div class="flex items-center gap-2">
-                                    <input id="pts-loss-input" type="number" min="0" max="10" step="1" onchange="updateScoringRules()" class="w-16 text-center font-extrabold text-slate-700 bg-white border border-slate-300 rounded-lg py-1 text-sm focus:ring-2 focus:ring-court-500 focus:outline-none">
-                                    <span class="text-xs text-slate-500 font-medium">pt</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-court-50 border border-court-200 rounded-xl p-4 text-xs text-court-900 space-y-2">
-                        <div class="font-bold flex items-center gap-1.5">
-                            <span class="text-court-700" aria-hidden="true">⚖️</span>
-                            <span>Criterio de Desempate Oficial</span>
-                        </div>
-                        <p class="leading-relaxed text-court-800">
-                            1. Mayor cantidad de <strong>Puntos Totales</strong>.<br>
-                            2. Mayor cantidad de <strong>Victorias</strong> (<code class="bg-white/80 px-1 rounded">+0.001 × Vic</code>).<br>
-                            3. Orden inicial de inscripción en la liga.
-                        </p>
-                    </div>
-                </div>
-
-        </section>
-
-        <!-- ========================================================= -->
-        <!-- PESTAÑA 2: REGISTRO RÁPIDO DE PARTIDO (1 VS 1)            -->
-        <!-- ========================================================= -->
-        <section id="view-quick" class="hidden max-w-3xl mx-auto space-y-6">
-            <div class="tone-lime bg-white rounded-2xl shadow-sm border border-zinc-200 overflow-hidden">
-                <div class="px-6 py-5 border-b border-zinc-200">
-                    <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-xl bg-lime-200 text-lime-800 flex items-center justify-center shrink-0">
-                            <span class="text-lg" aria-hidden="true">⚡</span>
-                        </div>
-                        <div>
-                            <h2 class="text-lg font-bold text-zinc-900">Asistente Rápido de Partido (1 vs 1)</h2>
-                            <p class="text-xs text-zinc-500">Registra un encuentro individual: suma una victoria al ganador y una derrota al perdedor en la jornada elegida.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <form onsubmit="handleQuickMatchSubmit(event)" class="p-6 space-y-5">
-                    <div>
-                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">1. Jornada de hoy</label>
-                        <input type="hidden" id="quick-date">
-                        <div id="quick-today" class="rounded-xl border px-4 py-3 text-sm font-semibold flex items-center gap-2"></div>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
-                            <label for="quick-winner" class="block text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
-                                <span class="text-emerald-600 mr-1" aria-hidden="true">🏆</span> Ganador (+1 Victoria)
-                            </label>
-                            <select id="quick-winner" class="w-full rounded-xl border border-emerald-300 bg-white px-3.5 py-2.5 text-sm font-bold text-navy-900 focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                                <!-- Opciones dinámicas -->
-                            </select>
-                        </div>
-
-                        <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-200">
-                            <label for="quick-loser" class="block text-xs font-bold uppercase tracking-wider text-rose-800 mb-2">
-                                <span class="text-rose-600 mr-1" aria-hidden="true">❌</span> Perdedor (+1 Derrota)
-                            </label>
-                            <select id="quick-loser" class="w-full rounded-xl border border-rose-300 bg-white px-3.5 py-2.5 text-sm font-bold text-navy-900 focus:ring-2 focus:ring-rose-500 focus:outline-none">
-                                <!-- Opciones dinámicas -->
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-slate-100">
-                        <span class="text-xs text-slate-500 flex items-center gap-1.5">
-                            <span class="text-court-600" aria-hidden="true">✅</span>
-                            <span id="quick-hint">Garantiza cuadre exacto (Dif: 0) en la jornada seleccionada</span>
-                        </span>
-                        <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-court-700 hover:bg-court-800 text-white font-bold text-sm shadow-md hover:shadow-lg transition disabled:bg-slate-300 disabled:hover:bg-slate-300 disabled:text-slate-500 disabled:shadow-none disabled:cursor-not-allowed flex items-center justify-center gap-2">
-                            <span aria-hidden="true">➕</span>
-                            <span>Registrar Resultado del Partido</span>
-                        </button>
-                    </div>
-                </form>
-            </div>
-
-            <!-- Historial Reciente de Partidos Rápidos de la Sesión -->
-            <div class="tone-violet bg-white rounded-2xl shadow-sm border border-zinc-200 p-6">
-                <div class="flex items-center justify-between mb-3">
-                    <h3 class="text-sm font-bold text-navy-900">Últimos partidos anotados desde el Asistente</h3>
-                    <span id="quick-log-count" class="text-xs font-semibold text-slate-500">0 registros</span>
-                </div>
-                <div id="quick-log-list" class="space-y-2 text-xs text-slate-600">
-                    <p class="text-slate-400 italic py-2">Aún no has registrado partidos individuales en esta sesión.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ========================================================= -->
-        <!-- PESTAÑA 3: RESULTADOS POR JORNADA (EDITABLE)              -->
-        <!-- ========================================================= -->
-        <section id="view-rounds" class="hidden space-y-6">
-            <!-- Agregar nueva jornada (solo editores) -->
-            <form id="round-add-form" data-admin-only onsubmit="addRound(event)" class="hidden tone-lime bg-white rounded-2xl shadow-sm border border-zinc-200 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-court-600 text-white flex items-center justify-center shrink-0"><span aria-hidden="true">🗓️</span></div>
-                    <div>
-                        <h3 class="text-sm font-bold text-navy-900">Agregar nueva jornada</h3>
-                        <p class="text-xs text-slate-500">Se crea para todos los jugadores con 0 victorias y 0 derrotas, y aparece al instante.</p>
-                    </div>
-                </div>
-                <div class="flex items-center gap-2">
-                    <input id="new-round-date" type="date" required class="rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-bold text-navy-900 focus:ring-2 focus:ring-court-600 focus:outline-none">
-                    <button type="submit" class="px-4 py-2 rounded-xl bg-court-700 hover:bg-court-800 text-white text-xs font-bold flex items-center gap-1.5 whitespace-nowrap"><span aria-hidden="true">➕</span> Agregar jornada</button>
-                </div>
-            </form>
-
-            <div class="tone-sky bg-white rounded-2xl shadow-sm border border-zinc-200 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                    <h2 class="text-lg font-bold text-navy-900 flex items-center gap-2">
-                        <span class="text-court-600" aria-hidden="true">✅</span>
-                        Resultados Editables por Jornada
-                    </h2>
-                    <p class="text-xs text-slate-500">Edita directamente las victorias y derrotas de cada jugador por fecha. Los puntos, el cuadre y el ranking se actualizan al instante.</p>
-                </div>
-                <div class="flex items-center gap-2">
-                    <label for="round-filter" class="text-xs font-bold text-slate-600 whitespace-nowrap">Filtrar fecha:</label>
-                    <select id="round-filter" onchange="renderRoundsView()" class="rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-bold text-navy-900 focus:ring-2 focus:ring-court-600 focus:outline-none">
-                        <option value="all">Todas las jornadas</option>
-                    </select>
-                </div>
-            </div>
-
-            <!-- Grilla de Tarjetas por Jornada -->
-            <div id="rounds-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-                <!-- Renderizado dinámico por JS -->
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Pie de página -->
-    <footer class="bg-white border-t border-zinc-200 mt-12 py-5">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-            <p><strong>Liga de Tenis Rotativa (2026)</strong> • Basado exactamente en la lógica de <code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-700">Registro_Tenis_Fines_de_Semana_2026-v3.xlsx</code></p>
-            <p id="footer-sync-status" class="flex items-center gap-1.5 text-court-700 font-medium">
-                <span aria-hidden="true">☁️</span> Sincronización en la nube activa (Firebase Realtime DB)
-            </p>
-        </div>
-    </footer>
-
-    <!-- Lógica Completa de la Aplicación con Firebase Realtime Database -->
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-        import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getDatabase, ref, set, update, increment, onValue } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-database.js";
-
-        // =========================================================================
-        // 1. CONFIGURACIÓN DE FIREBASE REALTIME DATABASE Y ESTADO INICIAL (2026)
-        // =========================================================================
-        const firebaseConfig = {
-            apiKey: "AIzaSyC_vZXquA24kJ410JMBCmp5jPKkE4heM5I",
-            authDomain: "tenis-rotativo.firebaseapp.com",
-            databaseURL: "https://tenis-rotativo-default-rtdb.firebaseio.com",
-            projectId: "tenis-rotativo",
-            storageBucket: "tenis-rotativo.firebasestorage.app",
-            messagingSenderId: "1029197173515",
-            appId: "1:1029197173515:web:5bdbb728fb4c181b2d080e"
-        };
-
-        const app = initializeApp(firebaseConfig);
-        const auth = getAuth(app);
-        const db = getDatabase(app);
-
-        // Referencia al nodo principal en Realtime Database
-        const leagueRef = ref(db, 'liga_tenis/temporada_2026');
-
-        const DEFAULT_DATES = ['Dom 22-Nov-2026', 'Sáb 28-Nov-2026', 'Dom 29-Nov-2026', 'Sáb 05-Dic-2026', 'Dom 06-Dic-2026', 'Sáb 12-Dic-2026', 'Dom 13-Dic-2026', 'Sáb 19-Dic-2026', 'Dom 20-Dic-2026', 'Sáb 26-Dic-2026', 'Dom 27-Dic-2026'];
-        function getInitialState() {
-            const createWinsRow = (firstDay) => [firstDay, ...Array(DEFAULT_DATES.length - 1).fill(0)];
-            const createLossesRow = (firstDay) => [firstDay, ...Array(DEFAULT_DATES.length - 1).fill(0)];
-
-            return {
-                ptsWin: 2,
-                ptsLoss: 1,
-                dates: [...DEFAULT_DATES],
-                players: [
-                    { id: 'p1', name: 'Rodrigo', wins: createWinsRow(3), losses: createLossesRow(3) },
-                    { id: 'p2', name: 'Gera', wins: createWinsRow(3), losses: createLossesRow(3) },
-                    { id: 'p3', name: 'Alexis', wins: createWinsRow(4), losses: createLossesRow(2) }
-                ],
-                quickLogs: []
-            };
-        }
-
-        let state = getInitialState();
-        let currentUser = null;
-        let unsubscribeDb = null;
-        let chartInstance = null;
-        let chartMetric = 'wins';
-        let dbIsEmpty = false;
-        let pendingRoundsRender = false;
-        let dbHasHoles = false;        // la base tiene jornadas borradas a mano (huecos null)
-        let pendingRepair = null;      // cambios para compactar la base
-        let repairInFlight = false;
-
-        // ---- Jornadas: orden cronológico (solo visual; los índices de datos no cambian) ----
-        function parseRoundTs(label) {
-            const m = /(\d{1,2})-([^-\s]{3})-(\d{4})/.exec(String(label));
-            if (!m) return Infinity;
-            const mon = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'].indexOf(m[2]);
-            return mon < 0 ? Infinity : Date.UTC(Number(m[3]), mon, Number(m[1]));
-        }
-        function sortedRoundIdx() {
-            return state.dates.map((d, i) => ({ i, t: parseRoundTs(d) }))
-                .sort((a, b) => (a.t === b.t ? a.i - b.i : (a.t < b.t ? -1 : 1)))
-                .map(o => o.i);
-        }
-
-        // ---- Compactar jornadas: conserva solo los índices de `keep` y reindexa todo ----
-        function buildCompactChanges(keep, srcDates, srcPlayers, srcLogs) {
-            const pick = (arr) => keep.map(i => Number(arr && arr[i]) || 0);
-            const changes = { dates: keep.map(i => srcDates[i]) };
-            srcPlayers.forEach((p, i) => {
-                if (!p) return;
-                changes[`players/${i}/wins`] = pick(p.wins);
-                changes[`players/${i}/losses`] = pick(p.losses);
-            });
-            srcLogs.forEach(l => {
-                if (l.dateIdx === undefined || l.dateIdx === null) return;
-                const ni = keep.indexOf(l.dateIdx);
-                if (ni === -1) changes[`quickLogs/${l.id}`] = null;
-                else if (ni !== l.dateIdx) changes[`quickLogs/${l.id}/dateIdx`] = ni;
-            });
-            return changes;
-        }
-
-        // Repara una sola vez los huecos de la base (solo si hay editor con sesión)
-        function maybeRepair() {
-            if (!pendingRepair || !currentUser || repairInFlight) return;
-            const changes = pendingRepair;
-            pendingRepair = null;
-            repairInFlight = true;
-            dbUpdate(changes, { repair: true }).then(ok => {
-                repairInFlight = false;
-                if (ok) showToast('Jornadas vacías reparadas en la base de datos');
-            });
-        }
-
-        // ---- Jornada de hoy (registro rápido) ----
-        function todayISO() {
-            const n = new Date();
-            return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`;
-        }
-        function getTodayRoundIdx() {
-            return state.dates.indexOf(labelFromISO(todayISO()));
-        }
-        const BASE = 'liga_tenis/temporada_2026';
-
-        function updateSyncBadge(status, text) {
-            const badge = document.getElementById('sync-status-badge');
-            const footer = document.getElementById('footer-sync-status');
-            if (!badge) return;
-            const base = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold ring-1 ';
-            if (status === 'online') {
-                badge.className = base + 'bg-emerald-50 text-emerald-700 ring-emerald-200';
-                badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> ${escapeHtml(text)}`;
-                if (footer) footer.innerHTML = `<span aria-hidden="true">☁️</span> ${escapeHtml(text)}`;
-            } else if (status === 'saving') {
-                badge.className = base + 'bg-sky-50 text-sky-700 ring-sky-200';
-                badge.innerHTML = `<span class="text-[10px] inline-block animate-spin" aria-hidden="true">🔄</span> Guardando...`;
-            } else {
-                badge.className = base + 'bg-rose-50 text-rose-700 ring-rose-200';
-                badge.innerHTML = `<span aria-hidden="true">⚠️</span> ${escapeHtml(text)}`;
-            }
-        }
-
-        function normalizeQuickLogs(raw) {
-            if (!raw) return [];
-            return Object.entries(raw)
-                .map(([id, v]) => ({ id, ...v }))
-                .sort((a, b) => (b.ts || 0) - (a.ts || 0))
-                .slice(0, 50);
-        }
-
-        function subscribeToLeagueData() {
-            if (unsubscribeDb) unsubscribeDb();
-            unsubscribeDb = onValue(leagueRef, (snapshot) => {
-                if (!snapshot.exists()) {
-                    dbIsEmpty = true;
-                    renderAll();
-                    if (currentUser) seedState();
-                    return;
-                }
-                dbIsEmpty = false;
-                const data = snapshot.val();
-                if (data && Array.isArray(data.players) && Array.isArray(data.dates)) {
-                    const rawDates = data.dates;
-                    const keep = [];
-                    rawDates.forEach((d, i) => { if (d !== null && d !== undefined && String(d).trim() !== '') keep.push(i); });
-                    const pick = (arr) => keep.map(i => Number(arr && arr[i]) || 0);
-                    state = {
-                        ptsWin: Number(data.ptsWin ?? 2),
-                        ptsLoss: Number(data.ptsLoss ?? 1),
-                        dates: keep.map(i => rawDates[i]),
-                        players: data.players.map(p => ({
-                            ...p,
-                            wins: pick(p.wins),
-                            losses: pick(p.losses)
-                        })),
-                        quickLogs: normalizeQuickLogs(data.quickLogs)
-                    };
-                    dbHasHoles = keep.length !== rawDates.length;
-                    if (dbHasHoles) {
-                        const rawLogs = Object.entries(data.quickLogs || {}).map(([id, v]) => ({ id, dateIdx: v && v.dateIdx }));
-                        pendingRepair = buildCompactChanges(keep, rawDates, data.players, rawLogs);
-                    } else {
-                        pendingRepair = null;
-                    }
-                    renderAll();
-                    maybeRepair();
-                    saveCache();
-                    updateSyncBadge('online', 'Sincronizado en tiempo real');
-                }
-            }, (error) => {
-                console.error('Error en suscripción Realtime DB:', error);
-                updateSyncBadge('error', `Error DB: ${error.code || 'Permiso denegado'}`);
-                showToast('Error de lectura: revisa las reglas de Realtime Database.', 'warning');
-            });
-        }
-
-        function initFirebaseSync() {
-            if (window.location.protocol === 'file:') {
-                updateSyncBadge('error', 'Usa servidor local (HTTP)');
-                return;
-            }
-            onAuthStateChanged(auth, async (user) => {
-                // Las sesiones anónimas antiguas no cuentan como editor
-                currentUser = (user && !user.isAnonymous) ? user : null;
-                applyAuthUI();
-                maybeRepair();
-                if (currentUser && dbIsEmpty) await seedState();
-            });
-            subscribeToLeagueData();
-        }
-
-        // Escritura puntual (multi-ruta, atómica). Acepta increment() y null para borrar.
-        async function dbUpdate(changes, opts = {}) {
-            if (!currentUser) {
-                showToast('Inicia sesión para editar.', 'warning');
-                return false;
-            }
-            if (dbHasHoles && !opts.repair) {
-                showToast('Reparando jornadas vacías… intenta de nuevo en un momento.', 'warning');
-                maybeRepair();
-                return false;
-            }
-            try {
-                updateSyncBadge('saving', 'Guardando...');
-                const payload = { [`${BASE}/updatedAt`]: new Date().toISOString() };
-                for (const [path, value] of Object.entries(changes)) payload[`${BASE}/${path}`] = value;
-                await update(ref(db), payload);
-                updateSyncBadge('online', 'Sincronizado en tiempo real');
-                return true;
-            } catch (e) {
-                console.error('Error guardando en Realtime DB:', e);
-                updateSyncBadge('error', `Error al guardar: ${e.code || 'Permiso denegado'}`);
-                showToast('No se pudo guardar. ¿Tu cuenta tiene permiso de edición?', 'warning');
-                return false;
-            }
-        }
-
-        async function seedState() {
-            if (!currentUser) return;
-            try {
-                const s = getInitialState();
-                await set(leagueRef, {
-                    ptsWin: s.ptsWin, ptsLoss: s.ptsLoss, dates: s.dates, players: s.players,
-                    updatedAt: new Date().toISOString()
-                });
-                dbIsEmpty = false;
-            } catch (e) {
-                console.error('Error inicializando datos:', e);
-            }
-        }
-
-        function applyReadOnly() {
-            const readOnly = !currentUser;
-            document.querySelectorAll(
-                '#rounds-grid input, #pts-win-input, #pts-loss-input, #quick-date, #quick-winner, #quick-loser, #view-quick button[type="submit"], #quick-log-list button'
-            ).forEach(el => { el.disabled = readOnly; });
-            const hint = document.getElementById('quick-hint');
-            if (hint) hint.textContent = readOnly ? 'Inicia sesión para registrar partidos' : 'Garantiza cuadre exacto (Dif: 0) en la jornada seleccionada';
-        }
-
-        function applyAuthUI() {
-            const logged = !!currentUser;
-            document.getElementById('login-btn').classList.toggle('hidden', logged);
-            document.getElementById('logout-btn').classList.toggle('hidden', !logged);
-            const label = document.getElementById('auth-user');
-            label.classList.toggle('hidden', !logged);
-            label.textContent = logged ? currentUser.email : '';
-            document.querySelectorAll('[data-admin-only]').forEach(el => el.classList.toggle('hidden', !logged));
-            if (!isEditingRounds()) renderRoundsView();
-            applyReadOnly();
-        }
-
-        function openLogin() { document.getElementById('login-dialog').showModal(); }
-
-        async function handleLogin(e) {
-            e.preventDefault();
-            const email = document.getElementById('login-email').value.trim();
-            const pass = document.getElementById('login-pass').value;
-            const errEl = document.getElementById('login-error');
-            errEl.classList.add('hidden');
-            try {
-                await signInWithEmailAndPassword(auth, email, pass);
-                document.getElementById('login-pass').value = '';
-                document.getElementById('login-dialog').close();
-                showToast('Sesión iniciada');
-                window.track('login', { method: 'email' });
-            } catch (err) {
-                errEl.textContent = 'Correo o contraseña incorrectos.';
-                errEl.classList.remove('hidden');
-            }
-        }
-
-        async function doLogout() {
-            await signOut(auth);
-            showToast('Sesión cerrada');
-        }
-
-        // =========================================================================
-        // 2. MOTOR DE CÁLCULO
-        // =========================================================================
-        function computeLeagueStats() {
-            const ptsWin = Number(state.ptsWin) || 0;
-            const ptsLoss = Number(state.ptsLoss) || 0;
-
-            const playerStats = state.players.map((player, initialIdx) => {
-                const totalWins = player.wins.reduce((acc, v) => acc + (Number(v) || 0), 0);
-                const totalLosses = player.losses.reduce((acc, v) => acc + (Number(v) || 0), 0);
-                const pj = totalWins + totalLosses;
-                const totalPoints = (totalWins * ptsWin) + (totalLosses * ptsLoss);
-
-                const winPct = pj > 0 ? (totalWins / pj) * 100 : 0;
-                const maxPossiblePts = pj * ptsWin;
-                const effPct = maxPossiblePts > 0 ? (totalPoints / maxPossiblePts) * 100 : 0;
-
-                const orderTieBreaker = (state.players.length - initialIdx) * 0.00001;
-                const tieBreakerIndex = totalPoints + (totalWins * 0.001) + orderTieBreaker;
-
-                return {
-                    ...player,
-                    initialIdx,
-                    totalWins,
-                    totalLosses,
-                    pj,
-                    totalPoints,
-                    winPct,
-                    effPct,
-                    tieBreakerIndex
-                };
-            });
-
-            const rankedPlayers = [...playerStats].sort((a, b) => b.tieBreakerIndex - a.tieBreakerIndex);
-            const globalWins = playerStats.reduce((acc, p) => acc + p.totalWins, 0);
-            const globalLosses = playerStats.reduce((acc, p) => acc + p.totalLosses, 0);
-
-            return { playerStats, rankedPlayers, globalWins, globalLosses };
-        }
-
-        // =========================================================================
-        // 3. RENDERIZADO Y ACCIONES
-        // =========================================================================
-        function isEditingRounds() {
-            const el = document.activeElement;
-            return !!(el && el.tagName === 'INPUT' && el.closest('#rounds-grid'));
-        }
-
-        function renderAll() {
-            const stats = computeLeagueStats();
-            const winIn = document.getElementById('pts-win-input');
-            const lossIn = document.getElementById('pts-loss-input');
-            if (document.activeElement !== winIn) winIn.value = state.ptsWin;
-            if (document.activeElement !== lossIn) lossIn.value = state.ptsLoss;
-            renderPodium(stats);
-            renderRecentMatches();
-            renderRankingTable(stats);
-            renderChart(stats);
-            renderQuickMatchForm();
-            renderPlayersList();
-            if (isEditingRounds()) { pendingRoundsRender = true; } else { renderRoundsView(); }
-            applyReadOnly();
-        }
-
-        document.addEventListener('focusout', () => {
-            setTimeout(() => {
-                if (pendingRoundsRender && !isEditingRounds()) {
-                    pendingRoundsRender = false;
-                    renderRoundsView();
-                    applyReadOnly();
-                }
-            }, 0);
-        });
-
-        function setChartMetric(metric) {
-            chartMetric = metric;
-            const winsBtn = document.getElementById('chart-mode-wins');
-            const pointsBtn = document.getElementById('chart-mode-points');
-            const subtitle = document.getElementById('chart-subtitle');
-
-            if (metric === 'wins') {
-                winsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-court-600 shadow-sm transition';
-                pointsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold text-zinc-500 hover:text-zinc-900 transition';
-                subtitle.textContent = 'Victorias de cada jugador en cada jornada';
-            } else {
-                pointsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold bg-court-600 shadow-sm transition';
-                winsBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold text-zinc-500 hover:text-zinc-900 transition';
-                subtitle.textContent = 'Puntos de cada jugador en cada jornada';
-            }
-            renderChart(computeLeagueStats());
-        }
-
-        function renderChart(stats) {
-            const ctx = document.getElementById('rankingChart');
-            if (!ctx) return;
-
-            const order = sortedRoundIdx();
-            let lastPos = 0;
-            order.forEach((di, pos) => {
-                if (state.players.some(p => (Number(p.wins[di]) || 0) + (Number(p.losses[di]) || 0) > 0)) lastPos = pos;
-            });
-            const shownOrder = order.slice(0, lastPos + 1);
-            const labels = shownOrder.map(di => state.dates[di]);
-            const ptsWin = Number(state.ptsWin) || 0;
-            const ptsLoss = Number(state.ptsLoss) || 0;
-            const palette = ['#7fc77f', '#6bb7e6', '#f2a36b', '#a98be0', '#ee8ba6', '#5cc9bd', '#e6b84c', '#9ccc65'];
-
-            const lead = stats && stats.rankedPlayers && stats.rankedPlayers[0];
-            const chip = document.getElementById('chart-leader');
-            if (chip && lead) chip.innerHTML = `<span class="text-amber-500" aria-hidden="true">👑</span> Líder: <strong>${escapeHtml(lead.name)}</strong> · ${lead.totalPoints} pts`;
-
-            const datasets = state.players.map((p, idx) => {
-                const color = palette[idx % palette.length];
-                let acc = 0;
-                const seriesData = shownOrder.map(dIdx => {
-                    const w = Number(p.wins[dIdx]) || 0;
-                    const l = Number(p.losses[dIdx]) || 0;
-                    return chartMetric === 'wins' ? w : (w * ptsWin) + (l * ptsLoss);
-                    
-                });
-                return {
-                    label: p.name,
-                    data: seriesData,
-                    borderColor: color,
-                    backgroundColor: color,
-                    borderWidth: 3,
-                    pointBackgroundColor: color,
-                    pointBorderColor: '#ffffff',
-                    pointBorderWidth: 2,
-                    pointRadius: 4,
-                    pointHoverRadius: 6,
-                    fill: false,
-                    tension: 0.2
-                };
-            });
-
-            if (chartInstance) chartInstance.destroy();
-            Chart.defaults.font.family = 'Inter';
-
-            chartInstance = new Chart(ctx, {
-                type: 'line',
-                data: { labels, datasets },
-                options: {
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    interaction: { mode: 'index', intersect: false },
-                    plugins: {
-                        legend: { position: 'top', align: 'end', labels: { color: '#5f5d79', font: { weight: '600', size: 10 }, usePointStyle: true, boxWidth: 8 } },
-                        tooltip: { backgroundColor: '#ffffff', titleColor: '#34324a', bodyColor: '#5f5d79', borderColor: '#e0d8f0', borderWidth: 1, padding: 10, cornerRadius: 10, boxPadding: 4 }
-                    },
-                    scales: {
-                        y: { beginAtZero: true, ticks: { precision: 0, color: '#6b6985' }, grid: { color: '#eee9f7' }, border: { display: false } },
-                        x: { ticks: { color: '#6b6985', maxRotation: 60 }, grid: { display: false }, border: { color: '#e4dcf1' } }
-                    }
-                }
-            });
-        }
-
-        function renderRoundsView() {
-            const filterSelect = document.getElementById('round-filter');
-            const grid = document.getElementById('rounds-grid');
-            if (!filterSelect || !grid) return;
-
-            const currentFilter = filterSelect.value || 'all';
-            const order = sortedRoundIdx().reverse();;
-            filterSelect.innerHTML = `<option value="all">Todas las jornadas (${state.dates.length})</option>` +
-                order.map(idx => `<option value="${idx}">${escapeHtml(state.dates[idx])}</option>`).join('');
-            const filterOk = currentFilter === 'all' || state.dates[parseInt(currentFilter, 10)] !== undefined;
-            filterSelect.value = filterOk ? currentFilter : 'all';
-
-            const ptsWin = Number(state.ptsWin) || 0;
-            const ptsLoss = Number(state.ptsLoss) || 0;
-            const indicesToRender = (!filterOk || currentFilter === 'all') ? order : [parseInt(currentFilter, 10)];
-
-            grid.innerHTML = indicesToRender.map(dIdx => {
-                const dateLabel = state.dates[dIdx];
-                const totalWins = state.players.reduce((sum, p) => sum + (Number(p.wins[dIdx]) || 0), 0);
-                const totalLosses = state.players.reduce((sum, p) => sum + (Number(p.losses[dIdx]) || 0), 0);
-                const diff = totalWins - totalLosses;
-                const hasActivity = totalWins > 0 || totalLosses > 0;
-
-                let statusBadge = hasActivity ? (diff === 0 ? `<span class="px-2 py-0.5 rounded text-[10px] bg-emerald-100 text-emerald-700 font-semibold">OK</span>` : `<span class="px-2 py-0.5 rounded text-[10px] bg-amber-100 text-amber-700 font-semibold">Dif: ${diff}</span>`) : `<span class="px-2 py-0.5 rounded text-[10px] bg-slate-200 text-slate-600">Sin partidos</span>`;
-
-                const rowsHtml = state.players.map((p, pIdx) => {
-                    const w = Number(p.wins[dIdx]) || 0;
-                    const l = Number(p.losses[dIdx]) || 0;
-                    const roundPts = (w * ptsWin) + (l * ptsLoss);
-                    return `
-                        <tr class="hover:bg-slate-50 transition">
-                            <td class="py-2.5 px-3 font-bold text-navy-900 text-xs">${escapeHtml(p.name)}</td>
-                            <td class="py-2 px-2 text-center">
-                                <input type="number" min="0" value="${w}" onchange="updateRoundStat('wins', ${pIdx}, ${dIdx}, this.value)" class="w-14 text-center font-extrabold text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-lg py-1 text-xs">
-                            </td>
-                            <td class="py-2 px-2 text-center">
-                                <input type="number" min="0" value="${l}" onchange="updateRoundStat('losses', ${pIdx}, ${dIdx}, this.value)" class="w-14 text-center font-extrabold text-rose-800 bg-rose-50 border border-rose-200 rounded-lg py-1 text-xs">
-                            </td>
-                            <td class="py-2.5 px-3 text-right font-black text-xs text-court-900">${roundPts} pts</td>
-                        </tr>
-                    `;
-                }).join('');
-
-                return `
-                    <div class="${hasActivity ? (diff === 0 ? 'tone-mint' : 'tone-amber') : 'tone-slate'} bg-white rounded-2xl shadow-sm border border-zinc-200 overflow-hidden flex flex-col justify-between card-hover">
-                        <div>
-                            <div class="px-4 py-3 border-b border-zinc-200 flex items-center justify-between">
-                                <span class="font-bold text-sm text-zinc-900">${escapeHtml(dateLabel)}</span>
-                                <span class="flex items-center gap-2">
-                                    ${statusBadge}
-                                    ${currentUser ? `<button type="button" onclick="deleteRound(${dIdx})" title="Eliminar jornada" aria-label="Eliminar jornada ${escapeHtml(dateLabel)}" class="px-2 py-1 rounded-lg text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100">🗑️ Eliminar</button>` : ''}
-                                </span>
-                            </div>
-                            <table class="w-full text-left border-collapse">
-                                <thead><tr class="bg-slate-50 text-[10px] text-slate-500 uppercase"><th class="py-2 px-3">Jugador</th><th class="py-2 px-2 text-center">Vic</th><th class="py-2 px-2 text-center">Der</th><th class="py-2 px-3 text-right">Pts</th></tr></thead>
-                                <tbody class="divide-y divide-slate-100">${rowsHtml}</tbody>
-                            </table>
-                        </div>
-                    </div>
-                `;
-            }).join('');
-        }
-
-        async function updateRoundStat(type, playerIdx, dateIdx, rawVal) {
-            if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-            const val = Math.min(999, Math.max(0, parseInt(rawVal, 10) || 0));
-            const ok = await dbUpdate({ [`players/${playerIdx}/${type}/${dateIdx}`]: val });
-            if (ok) { showToast(`${state.players[playerIdx].name} actualizado con éxito`); window.track('round_edited', { round: state.dates[dateIdx], field: type }); }
-            else renderAll();
-        }
-
-        function renderPodium(stats) {
-            const el = document.getElementById('podium');
-            if (!el) return;
-            el.innerHTML = stats.rankedPlayers.slice(0, 3).map((p, i) => {
-                const lead = i === 0;
-                const pct = p.winPct.toFixed(1).replace('.', ',');
-                return `<div class="${lead ? 'bg-court-50' : 'bg-white'} rounded-3xl p-6 sm:p-7 border ${lead ? 'border-court-500' : 'border-zinc-200'}" ${lead ? 'style="box-shadow:0 12px 34px -16px rgba(120,170,80,.45)"' : ''}>
-                    <div class="text-[11px] font-semibold tracking-[.14em] ${lead ? 'text-court-900' : 'text-slate-500'}">${['🥇', '🥈', '🥉'][i]} ${i + 1}°${lead ? ' · LÍDER' : ''}</div>
-                    <div class="font-display font-bold ${lead ? 'text-4xl' : 'text-3xl'} mt-2 text-navy-900 truncate">${escapeHtml(p.name)}</div>
-                    <div class="font-display font-bold leading-none mt-4 ${lead ? 'text-7xl sm:text-8xl text-court-800' : 'text-5xl sm:text-6xl text-navy-900'}">${p.totalPoints}<span class="text-lg font-semibold text-slate-500 ml-1.5">pts</span></div>
-                    <div class="text-sm text-slate-500 mt-4">${p.totalWins} victorias · ${p.totalLosses} derrotas · ${pct} %</div>
-                </div>`;
-            }).join('');
-        }
-
-        function renderRecentMatches() {
-            const el = document.getElementById('recent-matches');
-            if (!el) return;
-            el.innerHTML = state.quickLogs.length === 0
-                ? '<p class="text-slate-500 italic sm:col-span-2 lg:col-span-5">Aún no hay partidos registrados.</p>'
-                : state.quickLogs.slice(0, 5).map(l => `<div class="text-slate-700 rounded-xl bg-slate-50 border border-zinc-200 p-3"><strong class="text-navy-900">${escapeHtml(l.winner)}</strong> venció a ${escapeHtml(l.loser)}<div class="text-xs text-slate-500">${escapeHtml(l.date)}${l.time ? ' · ' + escapeHtml(l.time) : ''}</div></div>`).join('');
-        }
-
-        function posIcon(pos) {
-            const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
-            return medals[pos] ? `<span class="mr-1" aria-hidden="true">${medals[pos]}</span>${pos}°` : pos + '°';
-        }
-
-        function renderRankingTable(stats) {
-            const tbody = document.getElementById('ranking-tbody');
-            const roundOrder = sortedRoundIdx();
-            // Mejor día: jornada con más victorias del jugador (en empate, la más antigua)
-            const bestDay = (p) => {
-                let bestIdx = -1, bestW = 0;
-                roundOrder.forEach(di => {
-                    const w = Number(p.wins[di]) || 0;
-                    if (w > bestW) { bestW = w; bestIdx = di; }
-                });
-                return bestIdx < 0
-                    ? '<span class="text-slate-400">—</span>'
-                    : `<div class="font-semibold text-slate-700 text-xs">${escapeHtml(state.dates[bestIdx])}</div><div class="text-[10px] font-bold text-emerald-700">🏆 ${bestW} ${bestW === 1 ? 'victoria' : 'victorias'}</div>`;
-            };
-            tbody.innerHTML = stats.rankedPlayers.map((p, index) => {
-                const pos = index + 1;
-                return `
-                    <tr class="hover:bg-slate-50 transition">
-                        <td class="py-3.5 px-4 text-center font-bold text-xs">${posIcon(pos)}</td>
-                        <td class="py-3.5 px-4 font-bold text-navy-900 text-base">${escapeHtml(p.name)}</td>
-                        <td class="py-3.5 px-4 text-center bg-court-50/60 font-black text-sm text-court-800">${p.totalPoints}</td>
-                        <td class="py-3.5 px-4 text-center font-semibold text-slate-700">${p.pj}</td>
-                        <td class="py-3.5 px-4 text-center font-bold text-emerald-700">${p.totalWins}</td>
-                        <td class="py-3.5 px-4 text-center font-bold text-rose-600">${p.totalLosses}</td>
-                        <td class="py-3.5 px-4 text-center font-semibold text-slate-700">${p.winPct.toFixed(1)}%</td>
-                        <td class="py-3.5 px-4 text-center font-bold text-navy-900 text-xs">${p.effPct.toFixed(1)}%</td>
-                        <td class="py-3.5 px-4 text-center whitespace-nowrap bg-sky-50/60">${bestDay(p)}</td>
-                        <td class="py-3.5 px-4 text-right font-mono text-xs text-slate-500">${p.tieBreakerIndex.toFixed(3)}</td>
-                    </tr>
-                `;
-            }).join('');
-        }
-
-        function renderQuickMatchForm() {
-            const winnerSelect = document.getElementById('quick-winner');
-            const loserSelect = document.getElementById('quick-loser');
-            const prev = { winner: winnerSelect.value, loser: loserSelect.value };
-
-            // Jornada de hoy (se recalcula en cada render: al agregar/eliminar jornadas se actualiza sola)
-            const todayIdx = getTodayRoundIdx();
-            const todayLabel = labelFromISO(todayISO());
-            document.getElementById('quick-date').value = todayIdx >= 0 ? String(todayIdx) : '';
-            const todayBox = document.getElementById('quick-today');
-            todayBox.className = 'rounded-xl border px-4 py-3 text-sm font-semibold flex items-center gap-2 ' +
-                (todayIdx >= 0 ? 'bg-emerald-50 border-emerald-300 text-emerald-800' : 'bg-amber-50 border-amber-300 text-amber-800');
-            todayBox.innerHTML = todayIdx >= 0
-                ? `<span aria-hidden="true">✅</span> Hoy es jornada: <strong>${escapeHtml(state.dates[todayIdx])}</strong>`
-                : `<span aria-hidden="true">⚠️</span> Hoy (${escapeHtml(todayLabel)}) no hay jornada registrada`;
-
-            const playerOptions = state.players.map((p, idx) => `<option value="${idx}">${escapeHtml(p.name)}</option>`).join('');
-            winnerSelect.innerHTML = playerOptions;
-            loserSelect.innerHTML = playerOptions;
-
-            if (prev.winner !== '' && state.players[prev.winner]) winnerSelect.value = prev.winner;
-            if (prev.loser !== '' && state.players[prev.loser]) loserSelect.value = prev.loser;
-            else if (state.players.length > 1) loserSelect.value = '1';
-
-            const logList = document.getElementById('quick-log-list');
-            document.getElementById('quick-log-count').textContent = `${state.quickLogs.length} registros`;
-            logList.innerHTML = state.quickLogs.length === 0
-                ? `<p class="text-slate-400 italic py-2">Sin registros todavía.</p>`
-                : state.quickLogs.slice(0, 8).map(i => `
-                    <div class="p-2.5 rounded-xl bg-slate-50 border border-zinc-200 flex items-center justify-between gap-2">
-                        <span><strong>${escapeHtml(i.winner)}</strong> venció a <strong>${escapeHtml(i.loser)}</strong> (${escapeHtml(i.date)})</span>
-                        ${i.winnerIdx !== undefined ? `<button type="button" data-id="${escapeHtml(i.id)}" onclick="undoQuickLog(this.dataset.id)" class="shrink-0 px-2 py-1 rounded-lg text-[10px] font-bold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100">Deshacer</button>` : ''}
-                    </div>`).join('');
-        }
-
-        let currentTab = 'ranking';
-        function switchTab(tabName) {
-            if (tabName !== currentTab) {
-                currentTab = tabName;
-                try { history.replaceState(null, '', '#' + tabName); } catch (e) { /* ignorar */ }
-                const titles = { ranking: 'Ranking', quick: 'Registro', rounds: 'Jornadas' };
-                window.track('virtual_page_view', {
-                    page_title: 'Liga de Tenis · ' + (titles[tabName] || tabName),
-                    page_location: location.origin + location.pathname + '#' + tabName
-                });
-            }
-            ['ranking', 'quick', 'rounds'].forEach(t => {
-                const view = document.getElementById(`view-${t}`);
-                const btn = document.getElementById(`tab-btn-${t}`);
-                if (t === tabName) {
-                    view.classList.remove('hidden');
-                    btn.className = 'tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition whitespace-nowrap bg-court-600';
-                } else {
-                    view.classList.add('hidden');
-                    btn.className = 'tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition whitespace-nowrap text-slate-500 hover:text-zinc-900';
-                }
-            });
-            if (tabName === 'ranking') renderChart(computeLeagueStats());
-        }
-
-        async function updateScoringRules() {
-            const clamp = (v, def) => isNaN(v) ? def : Math.min(10, Math.max(0, v));
-            const w = clamp(parseInt(document.getElementById('pts-win-input').value, 10), 2);
-            const l = clamp(parseInt(document.getElementById('pts-loss-input').value, 10), 1);
-            const ok = await dbUpdate({ ptsWin: w, ptsLoss: l });
-            if (!ok) renderAll();
-        }
-
-        async function handleQuickMatchSubmit(e) {
-            e.preventDefault();
-            const dateIdx = getTodayRoundIdx();   // se recalcula al enviar (por si cambió el día)
-            if (dateIdx < 0) {
-                showToast(`Hoy (${labelFromISO(todayISO())}) no coincide con ninguna jornada registrada.`, 'warning', 4500);
-                return;
-            }
-            const winnerIdx = parseInt(document.getElementById('quick-winner').value, 10);
-            const loserIdx = parseInt(document.getElementById('quick-loser').value, 10);
-
-            if (winnerIdx === loserIdx) {
-                showToast('El ganador y el perdedor deben ser distintos.', 'warning');
-                return;
-            }
-
-            const logId = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-            const changes = {
-                [`players/${winnerIdx}/wins/${dateIdx}`]: increment(1),
-                [`players/${loserIdx}/losses/${dateIdx}`]: increment(1),
-                [`quickLogs/${logId}`]: {
-                    ts: Date.now(),
-                    date: state.dates[dateIdx],
-                    dateIdx, winnerIdx, loserIdx,
-                    winner: state.players[winnerIdx].name,
-                    loser: state.players[loserIdx].name,
-                    time: new Date().toLocaleTimeString('es-CL', { hour: '2-digit', minute: '2-digit' })
-                }
-            };
-            // Mantener solo los 50 registros más recientes
-            state.quickLogs.slice(49).forEach(l => { changes[`quickLogs/${l.id}`] = null; });
-
-            const ok = await dbUpdate(changes);
-            if (ok) { showToast(`Partido registrado en ${state.dates[dateIdx]}`); window.track('match_registered', { round: state.dates[dateIdx] }); }
-        }
-
-        async function undoQuickLog(id) {
-            const log = state.quickLogs.find(l => l.id === id);
-            if (!log || log.winnerIdx === undefined) return;
-            const curW = Number(state.players[log.winnerIdx]?.wins?.[log.dateIdx]) || 0;
-            const curL = Number(state.players[log.loserIdx]?.losses?.[log.dateIdx]) || 0;
-            let changes;
-            if (curW < 1 || curL < 1) {
-                // La jornada se editó a mano: restar dejaría valores negativos. Solo se quita del historial.
-                if (!confirm('Esa jornada fue editada a mano y ya no tiene ese resultado en los conteos.\n¿Quitar solo el registro del historial (sin modificar conteos)?')) return;
-                changes = { [`quickLogs/${id}`]: null };
-            } else {
-                if (!confirm(`¿Deshacer: ${log.winner} venció a ${log.loser} (${log.date})?`)) return;
-                changes = {
-                    [`players/${log.winnerIdx}/wins/${log.dateIdx}`]: increment(-1),
-                    [`players/${log.loserIdx}/losses/${log.dateIdx}`]: increment(-1),
-                    [`quickLogs/${id}`]: null
-                };
-            }
-            const ok = await dbUpdate(changes);
-            if (ok) window.track('match_undone', { round: log.date });
-            showToast(ok ? 'Registro deshecho' : 'No se pudo deshacer.', ok ? 'success' : 'warning');
-        }
-
-        function renderPlayersList() {
-            const list = document.getElementById('players-list');
-            if (!list) return;
-            list.innerHTML = state.players.map((p, i) => `
-                <li class="py-2 flex items-center justify-between gap-2">
-                    <span class="font-semibold text-navy-900">${escapeHtml(p.name)}</span>
-                    <button type="button" onclick="renamePlayer(${i})" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">Renombrar</button>
-                </li>`).join('');
-        }
-
-        const DAY_ABBR = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
-        const MON_ABBR = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
-
-        function labelFromISO(iso) {
-            const [y, m, d] = iso.split('-').map(Number);
-            const dow = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
-            return `${DAY_ABBR[dow]} ${String(d).padStart(2, '0')}-${MON_ABBR[m - 1]}-${y}`;
-        }
-
-        async function addRound(e) {
-            e.preventDefault();
-            const input = document.getElementById('new-round-date');
-            if (!input.value) return;
-            const label = labelFromISO(input.value);
-            if (state.dates.includes(label)) {
-                showToast('Esa jornada ya existe.', 'warning');
-                return;
-            }
-            const n = state.dates.length;
-            const changes = { [`dates/${n}`]: label };
-            state.players.forEach((_, i) => {
-                changes[`players/${i}/wins/${n}`] = 0;
-                changes[`players/${i}/losses/${n}`] = 0;
-            });
-            const ok = await dbUpdate(changes);
-            if (ok) {
-                input.value = '';
-                showToast(`Jornada ${label} agregada`);
-                window.track('round_added', { round: label });
-            }
-        }
-
-        async function deleteRound(idx) {
-            if (!currentUser) { showToast('Inicia sesión para editar.', 'warning'); return; }
-            if (state.dates.length <= 1) {
-                showToast('Debe quedar al menos una jornada.', 'warning');
-                return;
-            }
-            const label = state.dates[idx];
-            if (label === undefined) return;
-            const totW = state.players.reduce((a, p) => a + (Number(p.wins[idx]) || 0), 0);
-            const totL = state.players.reduce((a, p) => a + (Number(p.losses[idx]) || 0), 0);
-            const msg = `¿Eliminar la jornada "${label}"?\n\nSe borrarán ${totW} victorias y ${totL} derrotas registradas en ella ` +
-                `(y sus registros rápidos). El ranking y los gráficos se recalcularán.\n\nEsta acción no se puede deshacer.`;
-            if (!confirm(msg)) return;
-
-            const keep = state.dates.map((_, i) => i).filter(i => i !== idx);
-            const changes = buildCompactChanges(keep, state.dates, state.players, state.quickLogs);
-            document.getElementById('round-filter').value = 'all';   // los índices cambian: volver a "todas"
-            const ok = await dbUpdate(changes);
-            if (ok) { showToast(`Jornada ${label} eliminada`); window.track('round_deleted', { round: label }); }
-        }
-
-        async function renamePlayer(idx) {
-            const current = state.players[idx].name;
-            const name = (prompt('Nuevo nombre:', current) || '').trim().slice(0, 30);
-            if (!name || name === current) return;
-            await dbUpdate({ [`players/${idx}/name`]: name });
-        }
-
-        async function addPlayer(e) {
-            e.preventDefault();
-            const input = document.getElementById('new-player-name');
-            const name = input.value.trim().slice(0, 30);
-            if (!name) return;
-            const n = state.players.length;
-            const zeros = () => Array(state.dates.length).fill(0);
-            const ok = await dbUpdate({ [`players/${n}`]: { id: 'p' + (n + 1), name, wins: zeros(), losses: zeros() } });
-            if (ok) { input.value = ''; showToast(`${name} agregado`); }
-        }
-
-        function showToast(message, type = 'success', ms = 3000) {
-            const container = document.getElementById('toast-container');
-            const toast = document.createElement('div');
-            toast.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg text-xs font-bold ring-1 ${type === 'warning' ? 'bg-amber-100 text-amber-700 ring-amber-200' : 'bg-white text-emerald-700 ring-emerald-200'}`;
-            toast.innerHTML = escapeHtml(message);
-            container.appendChild(toast);
-            setTimeout(() => toast.remove(), ms);
-        }
-
-        function escapeHtml(str) {
-            return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-        }
-
-        // ===== Datos guardados para uso sin conexión =====
-        const CACHE_KEY = 'liga_tenis_cache_v1';
-        function saveCache() {
-            try { localStorage.setItem(CACHE_KEY, JSON.stringify(state)); } catch (e) { /* almacenamiento no disponible */ }
-        }
-        function loadCache() {
-            try {
-                const d = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
-                if (d && Array.isArray(d.players) && Array.isArray(d.dates) && Array.isArray(d.quickLogs)) { state = d; return true; }
-            } catch (e) { /* caché inválida */ }
-            return false;
-        }
-        window.addEventListener('offline', () => updateSyncBadge('error', 'Sin conexión · datos guardados'));
-        window.addEventListener('online', () => updateSyncBadge('online', 'Conexión restablecida'));
-
-        // ===== Compartir =====
-        async function shareApp() {
-            const lead = computeLeagueStats().rankedPlayers[0];
-            const url = location.origin + location.pathname;
-            const text = lead
-                ? `🎾 Liga de Tenis Rotativa 2026\n🏆 Líder: ${lead.name} (${lead.totalPoints} pts)\nMira el ranking en vivo:`
-                : '🎾 Ranking y resultados de la Liga de Tenis Rotativa 2026';
-            try {
-                if (navigator.share) { await navigator.share({ title: 'Liga de Tenis Rotativa 2026', text, url }); window.track('share', { method: 'native' }); return; }
-                await navigator.clipboard.writeText(`${text} ${url}`);
-                window.track('share', { method: 'copy_link' });
-                showToast('Enlace copiado 📋');
-            } catch (e) {
-                if (e && e.name === 'AbortError') return;
-                showToast('No se pudo compartir.', 'warning');
-            }
-        }
-
-        // ===== Instalar como app =====
-        let deferredInstall = null;
-        const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-        const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        function refreshInstallBtn() {
-            const btn = document.getElementById('install-btn');
-            if (btn) btn.classList.toggle('hidden', isStandalone() || !(deferredInstall || isIOS()));
-        }
-        window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferredInstall = e; refreshInstallBtn(); });
-        window.addEventListener('appinstalled', () => { window.track('install_app'); deferredInstall = null; refreshInstallBtn(); showToast('App instalada ✅'); });
-        async function installApp() {
-            if (deferredInstall) {
-                deferredInstall.prompt();
-                await deferredInstall.userChoice;
-                deferredInstall = null;
-                refreshInstallBtn();
-            } else if (isIOS()) {
-                showToast('En iPhone/iPad: toca Compartir ⬆️ y luego "Añadir a pantalla de inicio".', 'success', 8000);
-            }
-        }
-
-        if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-            window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch((err) => console.warn('Service worker no registrado:', err)));
-        }
-
-        window.switchTab = switchTab;
-        window.shareApp = shareApp;
-        window.installApp = installApp;
-        window.setChartMetric = setChartMetric;
-        window.updateScoringRules = updateScoringRules;
-        window.handleQuickMatchSubmit = handleQuickMatchSubmit;
-        window.renderRoundsView = () => { renderRoundsView(); applyReadOnly(); };
-        window.updateRoundStat = updateRoundStat;
-        window.undoQuickLog = undoQuickLog;
-        window.addPlayer = addPlayer;
-        window.renamePlayer = renamePlayer;
-        window.openLogin = openLogin;
-        window.handleLogin = handleLogin;
-        window.doLogout = doLogout;
-        window.addRound = addRound;
-        window.deleteRound = deleteRound;
-
-        window.addEventListener('DOMContentLoaded', () => {
-            const cached = loadCache();
-            renderAll();
-            if (cached && !navigator.onLine) updateSyncBadge('error', 'Sin conexión · datos guardados');
-            initFirebaseSync();
-            const h = location.hash.replace('#', '');
-            if (['ranking', 'quick', 'rounds'].includes(h)) switchTab(h);
-            refreshInstallBtn();
-        });
-    </script>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7MKB5KJ" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+<div style="padding:24px;font-family:sans-serif;text-align:center"><h1>🎾 Liga de Tenis Rotativa 2026</h1><p>Ranking en vivo, resultados por jornada y registro de partidos. Activa JavaScript para ver los datos de la liga.</p></div></noscript>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="login-dialog">
+ <form id="login-form" class="in" onsubmit="handleLogin(event)">
+  <h3>Iniciar sesión para editar</h3>
+  <input id="login-email" class="field" type="email" required autocomplete="username" placeholder="Correo">
+  <input id="login-pass" class="field" type="password" required autocomplete="current-password" placeholder="Contraseña">
+  <p id="login-error" class="err hide"></p>
+  <div class="acts2"><button type="button" class="btn ghost" onclick="this.closest('dialog').close()">Cancelar</button><button type="submit" class="btn ok">Entrar</button></div>
+ </form>
+ <div id="session-box" class="in hide">
+  <h3>Sesión activa</h3><p id="session-email" class="sub" style="word-break:break-all"></p>
+  <div class="acts2"><button type="button" class="btn ghost" onclick="this.closest('dialog').close()">Cerrar</button><button type="button" class="btn ok" onclick="doLogout()">Salir</button></div>
+ </div>
+</dialog>
+
+<div class="app">
+ <header class="head">
+  <div><h1>Liga Rotativa</h1><p>Temporada 2026 · Fines de semana</p></div>
+  <div class="acts">
+   <button id="install-btn" type="button" class="ibtn install hide" onclick="installApp()" aria-label="Instalar app" title="Instalar app"></button>
+   <button id="share-btn" type="button" class="ibtn" onclick="shareApp()" aria-label="Compartir" title="Compartir"></button>
+   <button id="auth-btn" type="button" class="ibtn" onclick="openAuth()" aria-label="Iniciar sesión" title="Iniciar sesión"></button>
+  </div>
+ </header>
+ <span id="sync-badge" class="sync"><i></i><span>Conectando a la nube…</span></span>
+
+ <main>
+  <section id="view-ranking" class="stack">
+   <div id="hero" class="hero"></div>
+   <section class="card"><h2>Tabla general</h2><p class="sub">Toca un jugador para ver su detalle</p><div id="rank-list" style="margin-top:6px"></div></section>
+   <section class="card">
+    <div class="top"><div><h2>Rendimiento por jornada</h2><p id="chart-sub" class="sub"></p></div>
+     <div class="seg"><button id="m-wins" type="button" onclick="setMetric('wins')">Victorias</button><button id="m-points" type="button" onclick="setMetric('points')">Puntos</button></div></div>
+    <div id="legend" class="legend"></div><div id="chart"></div>
+   </section>
+   <section class="card"><h2>Últimos partidos</h2><div id="recent"></div></section>
+   <section class="card hide" data-admin><h2>Jugadores</h2><div id="players-list" style="margin-top:6px"></div>
+    <form class="form" onsubmit="addPlayer(event)"><input id="new-player" class="field" maxlength="30" required placeholder="Nombre del nuevo jugador"><button class="btn sm" type="submit">Agregar</button></form></section>
+   <section class="card"><h2>Sistema de puntuación</h2><p class="sub">Valores configurables</p>
+    <div class="rule"><span>Puntos por victoria</span><div class="step w"><button onclick="bumpPts('ptsWin',-1)" aria-label="Menos">−</button><b id="pw">2</b><button onclick="bumpPts('ptsWin',1)" aria-label="Más">+</button></div></div>
+    <div class="rule"><span>Puntos por derrota</span><div class="step l"><button onclick="bumpPts('ptsLoss',-1)" aria-label="Menos">−</button><b id="pl">1</b><button onclick="bumpPts('ptsLoss',1)" aria-label="Más">+</button></div></div>
+    <div class="note"><b>Criterio de desempate</b><br>1. Más puntos totales. 2. Más victorias (+0.001 × Vic). 3. Orden de inscripción en la liga.</div>
+   </section>
+  </section>
+
+  <section id="view-quick" class="stack" hidden>
+   <div class="card today"><span class="dot" id="today-dot"></span><div><small>Jornada de hoy</small><b id="today-label"></b></div><span id="today-tag" class="tag"></span></div>
+   <section><div class="label"><span style="color:var(--win)">●</span> ¿Quién ganó? <span id="tag-w" class="tag ok"></span></div><div id="chips-w" class="chips"></div></section>
+   <section><div class="label"><span style="color:var(--loss)">●</span> ¿Quién perdió? <span id="tag-l" class="tag no"></span></div><div id="chips-l" class="chips"></div></section>
+   <p id="summary" class="summary"></p>
+   <button id="quick-btn" class="btn" type="button" onclick="registerMatch()"></button>
+   <section class="card"><div class="top"><h2>Partidos anotados</h2><span id="quick-count" class="tag"></span></div><div id="quick-log"></div></section>
+  </section>
+
+  <section id="view-rounds" class="stack" hidden>
+   <form id="add-round" class="card addround hide" data-admin onsubmit="addRound(event)">
+    <div><h2>Agregar jornada</h2><p class="sub">Se crea para todos con 0 victorias y 0 derrotas.</p></div>
+    <div class="form"><input id="new-round-date" class="field" type="date" required><button class="btn sm" type="submit">Agregar</button></div>
+   </form>
+   <div class="filter"><label for="round-filter" class="sub" style="font-weight:700">Filtrar fecha</label><select id="round-filter" class="field" onchange="renderRounds()"><option value="all">Todas las jornadas</option></select></div>
+   <div id="rounds-grid" class="stack"></div>
+  </section>
+ </main>
+ <footer class="foot"><span><strong>Liga de Tenis Rotativa (2026)</strong> · Basada en <code>Registro_Tenis_Fines_de_Semana_2026-v3.xlsx</code></span><span id="foot-sync">☁️ Sincronización en la nube activa (Firebase Realtime DB)</span></footer>
+</div>
+
+<nav class="tabbar" aria-label="Navegación principal" id="tabbar"></nav>
+
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,signOut} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+import {getDatabase,ref,set,update,increment,onValue} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-database.js";
+
+/* ============ 1. FIREBASE Y ESTADO ============ */
+const firebaseConfig={apiKey:"AIzaSyC_vZXquA24kJ410JMBCmp5jPKkE4heM5I",authDomain:"tenis-rotativo.firebaseapp.com",databaseURL:"https://tenis-rotativo-default-rtdb.firebaseio.com",projectId:"tenis-rotativo",storageBucket:"tenis-rotativo.firebasestorage.app",messagingSenderId:"1029197173515",appId:"1:1029197173515:web:5bdbb728fb4c181b2d080e"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getDatabase(app);
+const BASE='liga_tenis/temporada_2026',leagueRef=ref(db,BASE);
+const DEFAULT_DATES=['Dom 22-Nov-2026','Sáb 28-Nov-2026','Dom 29-Nov-2026','Sáb 05-Dic-2026','Dom 06-Dic-2026','Sáb 12-Dic-2026','Dom 13-Dic-2026','Sáb 19-Dic-2026','Dom 20-Dic-2026','Sáb 26-Dic-2026','Dom 27-Dic-2026'];
+function getInitialState(){
+  const row=f=>[f,...Array(DEFAULT_DATES.length-1).fill(0)];
+  return {ptsWin:2,ptsLoss:1,dates:[...DEFAULT_DATES],players:[
+    {id:'p1',name:'Rodrigo',wins:row(3),losses:row(3)},{id:'p2',name:'Gera',wins:row(3),losses:row(3)},{id:'p3',name:'Alexis',wins:row(4),losses:row(2)}],quickLogs:[]};
+}
+let state=getInitialState(),currentUser=null,unsubscribeDb=null,chartMetric='wins',dbIsEmpty=false,dbHasHoles=false,pendingRepair=null,repairInFlight=false;
+let sel={w:null,l:null},currentTab='ranking',deferredInstall=null;const openSet=new Set();
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const palette=['#3547F5','#FF8A4C','#12B5A0','#A06BFF','#FF5C8A','#E6B84C','#6BB7E6','#9CCC65'];
+const colorOf=i=>palette[(i<0?0:i)%palette.length];
+const av=(name,i)=>`<span class="av" style="background:${colorOf(i)}">${esc((name||'?')[0])}</span>`;
+const avByName=n=>av(n,state.players.findIndex(p=>p.name===n));
+const short=l=>String(l).replace(/^\S+\s/,'').replace(/-\d{4}$/,'');
+
+/* ---- Iconos ---- */
+const SV=(d,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const IC={rank:'<path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v4M9 20h6"/>',
+ add:'<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',cal:'<rect x="4" y="5" width="16" height="15" rx="4"/><path d="M8 3v4M16 3v4M4 10h16"/>',
+ share:'<path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>',lock:'<rect x="5" y="11" width="14" height="9" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/>',dl:'<path d="M12 4v11M8 11l4 4 4-4"/><path d="M5 20h14"/>'};
+const BALL='<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#E4F95A"/><path d="M3.5 6.5c5.5 3.5 5.5 9.5 0 13M22.5 6.5c-5.5 3.5-5.5 9.5 0 13" fill="none" stroke="#7d9a12" stroke-width="1.7" stroke-linecap="round"/></svg>';
+const COURT='<svg class="court" viewBox="0 0 250 220" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="2.5" aria-hidden="true"><rect x="20" y="20" width="210" height="190" rx="6"/><path d="M20 62h210M20 168h210M125 62v106M20 115h210"/><circle cx="205" cy="48" r="13" fill="#E4F95A" stroke="none"/></svg>';
+
+/* ---- Jornadas: orden cronológico (solo visual) ---- */
+function parseRoundTs(label){
+  const m=/(\d{1,2})-([^-\s]{3})-(\d{4})/.exec(String(label));if(!m)return Infinity;
+  const mon=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'].indexOf(m[2]);
+  return mon<0?Infinity:Date.UTC(Number(m[3]),mon,Number(m[1]));
+}
+function sortedRoundIdx(){return state.dates.map((d,i)=>({i,t:parseRoundTs(d)})).sort((a,b)=>a.t===b.t?a.i-b.i:(a.t<b.t?-1:1)).map(o=>o.i)}
+function buildCompactChanges(keep,srcDates,srcPlayers,srcLogs){
+  const pick=a=>keep.map(i=>Number(a&&a[i])||0),ch={dates:keep.map(i=>srcDates[i])};
+  srcPlayers.forEach((p,i)=>{if(!p)return;ch[`players/${i}/wins`]=pick(p.wins);ch[`players/${i}/losses`]=pick(p.losses)});
+  srcLogs.forEach(l=>{if(l.dateIdx===undefined||l.dateIdx===null)return;const ni=keep.indexOf(l.dateIdx);
+    if(ni===-1)ch[`quickLogs/${l.id}`]=null;else if(ni!==l.dateIdx)ch[`quickLogs/${l.id}/dateIdx`]=ni});
+  return ch;
+}
+function maybeRepair(){
+  if(!pendingRepair||!currentUser||repairInFlight)return;
+  const ch=pendingRepair;pendingRepair=null;repairInFlight=true;
+  dbUpdate(ch,{repair:true}).then(ok=>{repairInFlight=false;if(ok)showToast('Jornadas vacías reparadas en la base de datos')});
+}
+const DAY=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],MON=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+function todayISO(){const n=new Date();return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`}
+function labelFromISO(iso){const [y,m,d]=iso.split('-').map(Number);const dow=new Date(Date.UTC(y,m-1,d)).getUTCDay();return `${DAY[dow]} ${String(d).padStart(2,'0')}-${MON[m-1]}-${y}`}
+const getTodayRoundIdx=()=>state.dates.indexOf(labelFromISO(todayISO()));
+
+/* ---- Estado de sincronización ---- */
+function updateSyncBadge(status,text){
+  const b=$('sync-badge');if(!b)return;
+  if(status==='online'){b.className='sync online';b.innerHTML=`<i></i><span>${esc(text)}</span>`;$('foot-sync').textContent='☁️ '+text}
+  else if(status==='saving'){b.className='sync saving';b.innerHTML='<i></i><span>Guardando…</span>'}
+  else{b.className='sync error';b.innerHTML=`<i></i><span>${esc(text)}</span>`}
+}
+function normalizeQuickLogs(raw){if(!raw)return [];return Object.entries(raw).map(([id,v])=>({id,...v})).sort((a,b)=>(b.ts||0)-(a.ts||0)).slice(0,50)}
+
+function subscribeToLeagueData(){
+  if(unsubscribeDb)unsubscribeDb();
+  unsubscribeDb=onValue(leagueRef,snap=>{
+    if(!snap.exists()){dbIsEmpty=true;renderAll();if(currentUser)seedState();return}
+    dbIsEmpty=false;const data=snap.val();
+    if(data&&Array.isArray(data.players)&&Array.isArray(data.dates)){
+      const raw=data.dates,keep=[];
+      raw.forEach((d,i)=>{if(d!==null&&d!==undefined&&String(d).trim()!=='')keep.push(i)});
+      const pick=a=>keep.map(i=>Number(a&&a[i])||0);
+      state={ptsWin:Number(data.ptsWin??2),ptsLoss:Number(data.ptsLoss??1),dates:keep.map(i=>raw[i]),
+        players:data.players.map(p=>({...p,wins:pick(p.wins),losses:pick(p.losses)})),quickLogs:normalizeQuickLogs(data.quickLogs)};
+      dbHasHoles=keep.length!==raw.length;
+      if(dbHasHoles){const logs=Object.entries(data.quickLogs||{}).map(([id,v])=>({id,dateIdx:v&&v.dateIdx}));pendingRepair=buildCompactChanges(keep,raw,data.players,logs)}else pendingRepair=null;
+      renderAll();maybeRepair();saveCache();updateSyncBadge('online','Sincronizado en tiempo real');
+    }
+  },err=>{console.error('Error en suscripción Realtime DB:',err);updateSyncBadge('error',`Error DB: ${err.code||'Permiso denegado'}`);showToast('Error de lectura: revisa las reglas de Realtime Database.','warning')});
+}
+function initFirebaseSync(){
+  if(location.protocol==='file:'){updateSyncBadge('error','Usa servidor local (HTTP)');return}
+  onAuthStateChanged(auth,async user=>{
+    currentUser=(user&&!user.isAnonymous)?user:null;
+    applyAuthUI();maybeRepair();if(currentUser&&dbIsEmpty)await seedState();
+  });
+  subscribeToLeagueData();
+}
+async function dbUpdate(changes,opts={}){
+  if(!currentUser){showToast('Inicia sesión para editar.','warning');openAuth();return false}
+  if(dbHasHoles&&!opts.repair){showToast('Reparando jornadas vacías… intenta de nuevo en un momento.','warning');maybeRepair();return false}
+  try{
+    updateSyncBadge('saving');
+    const payload={[`${BASE}/updatedAt`]:new Date().toISOString()};
+    for(const [p,v] of Object.entries(changes))payload[`${BASE}/${p}`]=v;
+    await update(ref(db),payload);updateSyncBadge('online','Sincronizado en tiempo real');return true;
+  }catch(e){console.error('Error guardando en Realtime DB:',e);updateSyncBadge('error',`Error al guardar: ${e.code||'Permiso denegado'}`);showToast('No se pudo guardar. ¿Tu cuenta tiene permiso de edición?','warning');return false}
+}
+async function seedState(){
+  if(!currentUser)return;
+  try{const s=getInitialState();await set(leagueRef,{ptsWin:s.ptsWin,ptsLoss:s.ptsLoss,dates:s.dates,players:s.players,updatedAt:new Date().toISOString()});dbIsEmpty=false}catch(e){console.error('Error inicializando datos:',e)}
+}
+
+/* ---- Sesión ---- */
+function applyAuthUI(){
+  const on=!!currentUser,b=$('auth-btn');
+  b.className='ibtn'+(on?' on':'');b.innerHTML=SV(on?IC.user:IC.lock);
+  b.setAttribute('aria-label',on?'Sesión activa':'Iniciar sesión');b.title=on?currentUser.email:'Iniciar sesión';
+  document.querySelectorAll('[data-admin]').forEach(el=>el.classList.toggle('hide',!on));
+  renderAll();
+}
+function openAuth(){
+  $('login-form').classList.toggle('hide',!!currentUser);$('session-box').classList.toggle('hide',!currentUser);
+  if(currentUser)$('session-email').textContent=currentUser.email;
+  const d=$('login-dialog');if(!d.open)d.showModal();
+}
+async function handleLogin(e){
+  e.preventDefault();const err=$('login-error');err.classList.add('hide');
+  try{await signInWithEmailAndPassword(auth,$('login-email').value.trim(),$('login-pass').value);
+    $('login-pass').value='';$('login-dialog').close();showToast('Sesión iniciada');window.track('login',{method:'email'})}
+  catch(x){err.textContent='Correo o contraseña incorrectos.';err.classList.remove('hide')}
+}
+async function doLogout(){await signOut(auth);$('login-dialog').close();showToast('Sesión cerrada')}
+
+/* ============ 2. CÁLCULO ============ */
+function computeLeagueStats(){
+  const pw=Number(state.ptsWin)||0,pl=Number(state.ptsLoss)||0,n=state.players.length;
+  const playerStats=state.players.map((p,initialIdx)=>{
+    const totalWins=p.wins.reduce((a,v)=>a+(Number(v)||0),0),totalLosses=p.losses.reduce((a,v)=>a+(Number(v)||0),0),pj=totalWins+totalLosses;
+    const totalPoints=totalWins*pw+totalLosses*pl,maxPts=pj*pw;
+    return {...p,initialIdx,totalWins,totalLosses,pj,totalPoints,winPct:pj?totalWins/pj*100:0,effPct:maxPts?totalPoints/maxPts*100:0,
+      tieBreakerIndex:totalPoints+totalWins*0.001+(n-initialIdx)*0.00001};
+  });
+  return {playerStats,rankedPlayers:[...playerStats].sort((a,b)=>b.tieBreakerIndex-a.tieBreakerIndex)};
+}
+
+/* ============ 3. RENDER ============ */
+function renderAll(){
+  const st=computeLeagueStats();
+  renderHero(st);renderRank(st);renderChart();renderRecent();renderPlayers();renderQuick();renderRounds();
+  $('pw').textContent=state.ptsWin;$('pl').textContent=state.ptsLoss;renderTabs();
+}
+function renderHero(st){
+  const l=st.rankedPlayers[0];
+  $('hero').innerHTML=l?`${COURT}<span class="badge"><i></i>Líder de la liga</span><div class="name">${esc(l.name)}</div><div class="big">${l.totalPoints}<small>pts</small></div><div class="mini"><span>${l.totalWins} victorias</span><span>${l.totalLosses} derrotas</span><span>${l.winPct.toFixed(0)} % ganados</span></div>`:'';
+}
+function renderRank(st){
+  const order=sortedRoundIdx();
+  const best=p=>{let bi=-1,bw=0;order.forEach(di=>{const w=Number(p.wins[di])||0;if(w>bw){bw=w;bi=di}});
+    return bi<0?'—':`${esc(short(state.dates[bi]))} · ${bw} ${bw===1?'victoria':'victorias'}`};
+  $('rank-list').innerHTML=st.rankedPlayers.map((p,k)=>{
+    const id=p.id||('i'+p.initialIdx);
+    return `<details data-id="${esc(id)}" ${openSet.has(id)?'open':''}><summary class="row"><span class="pos ${k===0?'first':''}">${k+1}</span>${av(p.name,p.initialIdx)}
+     <div class="who"><b>${esc(p.name)}</b><small>${p.totalWins}V · ${p.totalLosses}D</small><i class="bar"><u style="width:${p.winPct}%;background:${colorOf(p.initialIdx)}"></u></i></div>
+     <div class="pts"><b>${p.totalPoints}</b><small>pts</small></div></summary>
+     <div class="det"><div><small>Partidos</small><b>${p.pj}</b></div><div><small>% victorias</small><b>${p.winPct.toFixed(1)} %</b></div><div><small>% efectividad</small><b>${p.effPct.toFixed(1)} %</b></div>
+     <div class="w2"><small>Mejor día</small><b>${best(p)}</b></div><div><small>Índice</small><b>${p.tieBreakerIndex.toFixed(3)}</b></div></div></details>`;
+  }).join('');
+}
+$('rank-list').addEventListener('toggle',e=>{const d=e.target;if(d.tagName==='DETAILS'){d.open?openSet.add(d.dataset.id):openSet.delete(d.dataset.id)}},true);
+
+function renderChart(){
+  const order=sortedRoundIdx();let last=0;
+  order.forEach((di,pos)=>{if(state.players.some(p=>(Number(p.wins[di])||0)+(Number(p.losses[di])||0)>0))last=pos});
+  const shown=order.slice(0,last+1),n=shown.length,W=340,H=170,L=24,R=10,T=10,B=24;
+  const pw=Number(state.ptsWin)||0,pl=Number(state.ptsLoss)||0;
+  const val=(p,di)=>{const w=Number(p.wins[di])||0,l=Number(p.losses[di])||0;return chartMetric==='wins'?w:w*pw+l*pl};
+  const max=Math.max(2,...state.players.flatMap(p=>shown.map(di=>val(p,di))));
+  const x=i=>L+i*(W-L-R)/Math.max(1,n-1),y=v=>T+(1-v/max)*(H-T-B);
+  let g='';for(let k=0;k<=3;k++){const v=max*k/3;g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${y(v)+3}" text-anchor="end">${Math.round(v)}</text>`}
+  const xl=shown.map((di,i)=>`<text x="${x(i)}" y="${H-6}" text-anchor="middle">${esc(short(state.dates[di]))}</text>`).join('');
+  const lines=state.players.map((p,pi)=>{const c=colorOf(pi);
+    return `<polyline points="${shown.map((di,i)=>`${x(i).toFixed(1)},${y(val(p,di)).toFixed(1)}`).join(' ')}" fill="none" stroke="${c}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`+
+      shown.map((di,i)=>`<circle cx="${x(i).toFixed(1)}" cy="${y(val(p,di)).toFixed(1)}" r="4" fill="var(--surface)" stroke="${c}" stroke-width="2.5"/>`).join('')}).join('');
+  $('chart').innerHTML=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Rendimiento por jornada">${g}${xl}${lines}</svg>`;
+  $('legend').innerHTML=state.players.map((p,i)=>`<span><i style="background:${colorOf(i)}"></i>${esc(p.name)}</span>`).join('');
+  $('chart-sub').textContent=chartMetric==='wins'?'Victorias de cada jugador en cada jornada':'Puntos de cada jugador en cada jornada';
+  $('m-wins').className=chartMetric==='wins'?'on':'';$('m-points').className=chartMetric==='points'?'on':'';
+}
+function setMetric(m){chartMetric=m;renderChart()}
+const matchRow=l=>`<div class="match">${avByName(l.winner)}<div><b>${esc(l.winner)}</b> venció a ${esc(l.loser)}<small>${esc(l.date)}${l.time?' · '+esc(l.time):''}</small></div></div>`;
+function renderRecent(){
+  $('recent').innerHTML=state.quickLogs.length?state.quickLogs.slice(0,5).map(matchRow).join(''):'<p class="sub" style="padding:10px 0">Aún no hay partidos registrados.</p>';
+}
+function renderPlayers(){
+  $('players-list').innerHTML=state.players.map((p,i)=>`<div class="match">${av(p.name,i)}<div><b>${esc(p.name)}</b></div><button type="button" class="mini-btn" onclick="renamePlayer(${i})">Renombrar</button></div>`).join('');
+}
+
+/* ---- Registro de partido ---- */
+function renderQuick(){
+  if(sel.w!==null&&!state.players[sel.w])sel.w=null;if(sel.l!==null&&!state.players[sel.l])sel.l=null;
+  const ti=getTodayRoundIdx(),has=ti>=0;
+  $('today-dot').innerHTML=BALL;
+  $('today-label').textContent=has?short(state.dates[ti]):labelFromISO(todayISO()).replace(/-\d{4}$/,'').replace('-',' ');
+  const tg=$('today-tag');tg.className='tag '+(has?'ok':'dif');tg.textContent=has?'Hoy':'Sin jornada';
+  $('tag-w').textContent=`+${state.ptsWin} pts`;$('tag-l').textContent=`+${state.ptsLoss} pt`;
+  ['w','l'].forEach(k=>{$('chips-'+k).innerHTML=state.players.map((p,i)=>`<button type="button" class="pchip ${sel[k]===i?(k==='w'?'win':'loss'):''}" onclick="pick('${k}',${i})" aria-pressed="${sel[k]===i}">${av(p.name,i)}${esc(p.name)}</button>`).join('')});
+  const ready=sel.w!==null&&sel.l!==null,btn=$('quick-btn');
+  $('summary').innerHTML=!has?`Hoy no hay una jornada creada. Agrégala en <b>Jornadas</b>.`:ready?`<b>${esc(state.players[sel.w].name)}</b> vence a <b>${esc(state.players[sel.l].name)}</b>`:'Elige al ganador y al perdedor';
+  btn.disabled=!has||!ready;
+  btn.textContent=!has?'Hoy no hay jornada':!ready?'Elige ganador y perdedor':currentUser?'Registrar partido':'Inicia sesión para registrar';
+  $('quick-count').textContent=`${state.quickLogs.length} registros`;
+  $('quick-log').innerHTML=state.quickLogs.length?state.quickLogs.slice(0,8).map(l=>`<div class="match">${avByName(l.winner)}<div><b>${esc(l.winner)}</b> venció a <b>${esc(l.loser)}</b><small>${esc(l.date)}${l.time?' · '+esc(l.time):''}</small></div>${currentUser&&l.winnerIdx!==undefined?`<button type="button" class="mini-btn del" data-id="${esc(l.id)}" onclick="undoQuickLog(this.dataset.id)">Deshacer</button>`:''}</div>`).join(''):'<p class="sub" style="padding:10px 0">Sin registros todavía.</p>';
+}
+function pick(k,i){const o=k==='w'?'l':'w';if(sel[o]===i)sel[o]=null;sel[k]=sel[k]===i?null:i;renderQuick()}
+async function registerMatch(){
+  if(!currentUser){openAuth();return}
+  const di=getTodayRoundIdx();
+  if(di<0){showToast(`Hoy (${labelFromISO(todayISO())}) no coincide con ninguna jornada registrada.`,'warning');return}
+  const {w,l}=sel;if(w===null||l===null)return;
+  if(w===l){showToast('El ganador y el perdedor deben ser distintos.','warning');return}
+  const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  const ch={[`players/${w}/wins/${di}`]:increment(1),[`players/${l}/losses/${di}`]:increment(1),
+    [`quickLogs/${id}`]:{ts:Date.now(),date:state.dates[di],dateIdx:di,winnerIdx:w,loserIdx:l,winner:state.players[w].name,loser:state.players[l].name,time:new Date().toLocaleTimeString('es-CL',{hour:'2-digit',minute:'2-digit'})}};
+  state.quickLogs.slice(49).forEach(x=>{ch[`quickLogs/${x.id}`]=null});
+  if(await dbUpdate(ch)){sel={w:null,l:null};showToast(`Partido registrado en ${state.dates[di]}`);window.track('match_registered',{round:state.dates[di]});renderQuick()}
+}
+async function undoQuickLog(id){
+  const log=state.quickLogs.find(l=>l.id===id);if(!log||log.winnerIdx===undefined)return;
+  const cw=Number(state.players[log.winnerIdx]?.wins?.[log.dateIdx])||0,cl=Number(state.players[log.loserIdx]?.losses?.[log.dateIdx])||0;let ch;
+  if(cw<1||cl<1){
+    if(!confirm('Esa jornada fue editada a mano y ya no tiene ese resultado en los conteos.\n¿Quitar solo el registro del historial (sin modificar conteos)?'))return;
+    ch={[`quickLogs/${id}`]:null};
+  }else{
+    if(!confirm(`¿Deshacer: ${log.winner} venció a ${log.loser} (${log.date})?`))return;
+    ch={[`players/${log.winnerIdx}/wins/${log.dateIdx}`]:increment(-1),[`players/${log.loserIdx}/losses/${log.dateIdx}`]:increment(-1),[`quickLogs/${id}`]:null};
+  }
+  const ok=await dbUpdate(ch);if(ok)window.track('match_undone',{round:log.date});showToast(ok?'Registro deshecho':'No se pudo deshacer.',ok?'success':'warning');
+}
+
+/* ---- Jornadas ---- */
+function renderRounds(){
+  const f=$('round-filter'),grid=$('rounds-grid');if(!f||!grid)return;
+  const cur=f.value||'all',order=sortedRoundIdx().reverse();
+  const opts=`<option value="all">Todas las jornadas (${state.dates.length})</option>`+order.map(i=>`<option value="${i}">${esc(state.dates[i])}</option>`).join('');
+  if(f.dataset.sig!==opts){f.innerHTML=opts;f.dataset.sig=opts}
+  const ok=cur==='all'||state.dates[parseInt(cur,10)]!==undefined;f.value=ok?cur:'all';
+  const pw=Number(state.ptsWin)||0,pl=Number(state.ptsLoss)||0,list=(!ok||cur==='all')?order:[parseInt(cur,10)];
+  grid.innerHTML=list.map(di=>{
+    const tw=state.players.reduce((s,p)=>s+(Number(p.wins[di])||0),0),tl=state.players.reduce((s,p)=>s+(Number(p.losses[di])||0),0),diff=tw-tl;
+    const tag=tw+tl===0?'<span class="tag">Sin partidos</span>':diff===0?'<span class="tag ok">Cuadra</span>':`<span class="tag dif">Dif. ${diff>0?'+':''}${diff}</span>`;
+    const rows=state.players.map((p,pi)=>{const w=Number(p.wins[di])||0,l=Number(p.losses[di])||0;
+      return `<div class="rplayer"><div class="nm">${av(p.name,pi)}<div>${esc(p.name)}<small>${w*pw+l*pl} pts</small></div></div>
+       <div class="step w"><button onclick="step('wins',${pi},${di},-1)" aria-label="Menos victorias de ${esc(p.name)}">−</button><b>${w}</b><button onclick="step('wins',${pi},${di},1)" aria-label="Más victorias de ${esc(p.name)}">+</button></div>
+       <div class="step l"><button onclick="step('losses',${pi},${di},-1)" aria-label="Menos derrotas de ${esc(p.name)}">−</button><b>${l}</b><button onclick="step('losses',${pi},${di},1)" aria-label="Más derrotas de ${esc(p.name)}">+</button></div></div>`}).join('');
+    return `<section class="card"><div class="rhead"><b>${esc(state.dates[di])}</b><span>${tag}${currentUser?`<button type="button" class="mini-btn del" onclick="deleteRound(${di})" aria-label="Eliminar jornada ${esc(state.dates[di])}">Eliminar</button>`:''}</span></div>
+      <div class="cols"><span>Jugador</span><span>Victorias</span><span>Derrotas</span></div>${rows}</section>`;
+  }).join('');
+}
+async function step(type,pi,di,d){
+  const cur=Number(state.players[pi][type][di])||0;if(cur+d<0||cur+d>999)return;
+  if(!currentUser){openAuth();return}
+  const ok=await dbUpdate({[`players/${pi}/${type}/${di}`]:increment(d)});
+  if(ok)window.track('round_edited',{round:state.dates[di],field:type});
+}
+async function addRound(e){
+  e.preventDefault();const input=$('new-round-date');if(!input.value)return;
+  const label=labelFromISO(input.value);if(state.dates.includes(label)){showToast('Esa jornada ya existe.','warning');return}
+  const n=state.dates.length,ch={[`dates/${n}`]:label};
+  state.players.forEach((_,i)=>{ch[`players/${i}/wins/${n}`]=0;ch[`players/${i}/losses/${n}`]=0});
+  if(await dbUpdate(ch)){input.value='';showToast(`Jornada ${label} agregada`);window.track('round_added',{round:label})}
+}
+async function deleteRound(idx){
+  if(!currentUser){showToast('Inicia sesión para editar.','warning');return}
+  if(state.dates.length<=1){showToast('Debe quedar al menos una jornada.','warning');return}
+  const label=state.dates[idx];if(label===undefined)return;
+  const tw=state.players.reduce((a,p)=>a+(Number(p.wins[idx])||0),0),tl=state.players.reduce((a,p)=>a+(Number(p.losses[idx])||0),0);
+  if(!confirm(`¿Eliminar la jornada "${label}"?\n\nSe borrarán ${tw} victorias y ${tl} derrotas registradas en ella (y sus registros rápidos). El ranking y los gráficos se recalcularán.\n\nEsta acción no se puede deshacer.`))return;
+  const keep=state.dates.map((_,i)=>i).filter(i=>i!==idx);
+  $('round-filter').value='all';
+  if(await dbUpdate(buildCompactChanges(keep,state.dates,state.players,state.quickLogs))){showToast(`Jornada ${label} eliminada`);window.track('round_deleted',{round:label})}
+}
+
+/* ---- Jugadores y puntuación ---- */
+async function renamePlayer(i){
+  const cur=state.players[i].name,name=(prompt('Nuevo nombre:',cur)||'').trim().slice(0,30);
+  if(!name||name===cur)return;await dbUpdate({[`players/${i}/name`]:name});
+}
+async function addPlayer(e){
+  e.preventDefault();const input=$('new-player'),name=input.value.trim().slice(0,30);if(!name)return;
+  const n=state.players.length,z=()=>Array(state.dates.length).fill(0);
+  if(await dbUpdate({[`players/${n}`]:{id:'p'+(n+1),name,wins:z(),losses:z()}})){input.value='';showToast(`${name} agregado`)}
+}
+async function bumpPts(key,d){
+  const clamp=v=>Math.min(10,Math.max(0,v)),w=clamp(Number(state.ptsWin)+(key==='ptsWin'?d:0)),l=clamp(Number(state.ptsLoss)+(key==='ptsLoss'?d:0));
+  await dbUpdate({ptsWin:w,ptsLoss:l});
+}
+
+/* ---- Navegación ---- */
+function renderTabs(){
+  $('tabbar').innerHTML=[['ranking','rank','Ranking'],['quick','add','Registrar'],['rounds','cal','Jornadas']].map(([id,ic,lb])=>
+    `<button type="button" class="tab ${currentTab===id?'on':''}" onclick="switchTab('${id}')" ${currentTab===id?'aria-current="page"':''}>${SV(IC[ic],24)}<span>${lb}</span></button>`).join('');
+}
+function switchTab(tab){
+  if(tab!==currentTab){
+    currentTab=tab;try{history.replaceState(null,'','#'+tab)}catch(e){}
+    const t={ranking:'Ranking',quick:'Registro',rounds:'Jornadas'};
+    window.track('virtual_page_view',{page_title:'Liga de Tenis · '+(t[tab]||tab),page_location:location.origin+location.pathname+'#'+tab});
+    window.scrollTo({top:0});
+  }
+  ['ranking','quick','rounds'].forEach(t=>{$('view-'+t).hidden=t!==tab});
+  renderTabs();if(tab==='ranking')renderChart();
+}
+
+/* ---- Toast, caché, compartir, instalar ---- */
+let tt;function showToast(msg,type='success',ms=3000){const t=$('toast');t.textContent=msg;t.className=type==='warning'?'warning show':'show';clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),ms)}
+const CACHE_KEY='liga_tenis_cache_v1';
+function saveCache(){try{localStorage.setItem(CACHE_KEY,JSON.stringify(state))}catch(e){}}
+function loadCache(){try{const d=JSON.parse(localStorage.getItem(CACHE_KEY)||'null');if(d&&Array.isArray(d.players)&&Array.isArray(d.dates)&&Array.isArray(d.quickLogs)){state=d;return true}}catch(e){}return false}
+window.addEventListener('offline',()=>updateSyncBadge('error','Sin conexión · datos guardados'));
+window.addEventListener('online',()=>updateSyncBadge('online','Conexión restablecida'));
+async function shareApp(){
+  const lead=computeLeagueStats().rankedPlayers[0],url=location.origin+location.pathname;
+  const text=lead?`🎾 Liga de Tenis Rotativa 2026\n🏆 Líder: ${lead.name} (${lead.totalPoints} pts)\nMira el ranking en vivo:`:'🎾 Ranking y resultados de la Liga de Tenis Rotativa 2026';
+  try{
+    if(navigator.share){await navigator.share({title:'Liga de Tenis Rotativa 2026',text,url});window.track('share',{method:'native'});return}
+    await navigator.clipboard.writeText(`${text} ${url}`);window.track('share',{method:'copy_link'});showToast('Enlace copiado 📋');
+  }catch(e){if(e&&e.name==='AbortError')return;showToast('No se pudo compartir.','warning')}
+}
+const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function refreshInstallBtn(){$('install-btn').classList.toggle('hide',isStandalone()||!(deferredInstall||isIOS()))}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;refreshInstallBtn()});
+window.addEventListener('appinstalled',()=>{window.track('install_app');deferredInstall=null;refreshInstallBtn();showToast('App instalada ✅')});
+async function installApp(){
+  if(deferredInstall){deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;refreshInstallBtn()}
+  else if(isIOS())showToast('En iPhone/iPad: toca Compartir ⬆️ y luego "Añadir a pantalla de inicio".','success',8000);
+}
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')){
+  addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(err=>console.warn('Service worker no registrado:',err)));
+}
+
+Object.assign(window,{switchTab,shareApp,installApp,setMetric,bumpPts,registerMatch,pick,undoQuickLog,addPlayer,renamePlayer,openAuth,handleLogin,doLogout,addRound,deleteRound,step,renderRounds});
+
+addEventListener('DOMContentLoaded',()=>{
+  $('share-btn').innerHTML=SV(IC.share);$('install-btn').innerHTML=SV(IC.dl);
+  const cached=loadCache();applyAuthUI();
+  if(cached&&!navigator.onLine)updateSyncBadge('error','Sin conexión · datos guardados');
+  initFirebaseSync();
+  const h=location.hash.replace('#','');
+  if(['ranking','quick','rounds'].includes(h))switchTab(h);
+  refreshInstallBtn();
+});
+</script>
 </body>
 </html>
